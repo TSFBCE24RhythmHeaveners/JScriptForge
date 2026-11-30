@@ -621,6 +621,12 @@
 			 <block type="playnotegmidi"><value name="playnote"><shadow type="math_number"><field name="NUM">60</field></shadow></value></block>
 			 <block type="calculate_note_as_play_rate"><value name="convert note"><shadow type="math_number"><field name="NUM">60</field></shadow></value></block>
 		 </category>
+		 <category name="Wick Timeline" colour="0">
+		     <block type="wick_play_project"></block>
+		     <block type="wick_play_sprite"></block>
+		     <block type="wick_stop_project"></block>
+		     <block type="wick_stop_sprite"></block>
+		 </category>
          <category name="Addons" toolboxitemid="categoryAddon" colour="50" id="addons">
              <button text="Add an addon..." callbackkey="addAddon"></button>
          </category>
@@ -792,7 +798,7 @@ Blockly.Xml.domToWorkspace(xml, workspace);
    <script src="gsmWindowFunction.js"></script>
    <script src="gvbvdxx_blocks.js"></script>
    <script src="URLsettings.js"></script>
-   <script src="exampleaddon.js"></script>
+   <script src="wick_timeline.js"></script>
    <script src="notnull.js"></script>
    <script src="openlinkblankself.js"></script>
    <script src="waitseconds.js"></script>

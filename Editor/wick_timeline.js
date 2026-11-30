@@ -41,7 +41,7 @@ Blockly.defineBlocksWithJsonArray([
   "previousStatement": null,
   "nextStatement": null,
   "colour": 0,
-  "tooltip": "Ceases the project's timeline.",
+  "tooltip": "Stops the project's timeline.",
   "helpUrl": "",
   "inputsInline": false
 },{
@@ -56,7 +56,7 @@ Blockly.defineBlocksWithJsonArray([
   "previousStatement": null,
   "nextStatement": null,
   "colour": 0,
-  "tooltip": "Ceases the current sprite's timeline.",
+  "tooltip": "Stops the current sprite's timeline.",
   "helpUrl": "",
   "inputsInline": false
 },{

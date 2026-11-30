@@ -12,7 +12,7 @@ Blockly.defineBlocksWithJsonArray([
   "previousStatement": null,
   "nextStatement": null,
   "colour": 165,
-  "tooltip": "Sets the current sprite's horizontal position.",
+  "tooltip": "Sets the current object's horizontal position.",
   "helpUrl": "",
   "inputsInline": false
 },{
@@ -28,7 +28,7 @@ Blockly.defineBlocksWithJsonArray([
   "previousStatement": null,
   "nextStatement": null,
   "colour": 165,
-  "tooltip": "Sets the current sprite's vertical position.",
+  "tooltip": "Sets the current object's vertical position.",
   "helpUrl": "",
   "inputsInline": false
 }
@@ -40,6 +40,6 @@ Blockly.JavaScript['wick_horz_set'] = function(block) {
 };
 Blockly.JavaScript['wick_vert_set'] = function(block) {
   var sprite_yposition_set = Blockly.JavaScript.valueToCode(block, 'yposition', javascript.Order.ATOMIC);
-  var code = 'this.y = ( + sprite_yposition_set + ');\n';
+  var code = 'this.y = (' + sprite_yposition_set + ');\n';
   return code;
 };

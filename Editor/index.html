@@ -500,6 +500,23 @@
         </value>
 		  </block>
 	  </category>
+		 <category name="Extras (Inputs)" colour="40">
+             <block type="openlink"><value name="OpenLinkURL"><shadow type="text"><field name="TEXT">URL</field></shadow></value></block>
+			 <block type="openlinknew"><value name="OpenLinkURLNew"><shadow type="text"><field name="TEXT">URL</field></shadow></value></block>
+			 <block type="openlinkself"><value name="OpenLinkURLSelf"><shadow type="text"><field name="TEXT">URL</field></shadow></value></block>
+         </category>
+		 <category name="Sounds (Inputs)" colour="320">
+			 <block type="scratch_play_sound"><value name="sound"><shadow type="text"><field name="TEXT">Meow.wav</field></shadow></value></block>
+			 <block type="speak"><value name="SpeakText"><shadow type="text"><field name="TEXT">abc</field></shadow></value></block>
+			 <block type="playnotegmidi"><value name="playnote"><shadow type="math_number"><field name="NUM">60</field></shadow></value></block>
+			 <block type="calculate_note_as_play_rate"><value name="convert note"><shadow type="math_number"><field name="NUM">60</field></shadow></value></block>
+		 </category>
+		 <category name="Wick Timeline" colour="0">
+		     <block type="wick_play_project"></block>
+		     <block type="wick_play_sprite"></block>
+		     <block type="wick_stop_project"></block>
+		     <block type="wick_stop_sprite"></block>
+		 </category>
       <category name="Controls" colour="30">
         <block type="clear_timeout_hat"></block>
 		<block type="clear_timeout"></block>
@@ -609,23 +626,6 @@
              <block type="set_setting_sound_component"></block>
 			 <block type="playnotegmidi"></block>
 	         <block type="calculate_note_as_play_rate"></block>
-		 </category>
-		 <category name="Extras (Inputs)" colour="0">
-             <block type="openlink"><value name="OpenLinkURL"><shadow type="text"><field name="TEXT">URL</field></shadow></value></block>
-			 <block type="openlinknew"><value name="OpenLinkURLNew"><shadow type="text"><field name="TEXT">URL</field></shadow></value></block>
-			 <block type="openlinkself"><value name="OpenLinkURLSelf"><shadow type="text"><field name="TEXT">URL</field></shadow></value></block>
-         </category>
-		 <category name="Sounds (Inputs)" colour="320">
-			 <block type="scratch_play_sound"><value name="sound"><shadow type="text"><field name="TEXT">Meow.wav</field></shadow></value></block>
-			 <block type="speak"><value name="SpeakText"><shadow type="text"><field name="TEXT">abc</field></shadow></value></block>
-			 <block type="playnotegmidi"><value name="playnote"><shadow type="math_number"><field name="NUM">60</field></shadow></value></block>
-			 <block type="calculate_note_as_play_rate"><value name="convert note"><shadow type="math_number"><field name="NUM">60</field></shadow></value></block>
-		 </category>
-		 <category name="Wick Timeline" colour="0">
-		     <block type="wick_play_project"></block>
-		     <block type="wick_play_sprite"></block>
-		     <block type="wick_stop_project"></block>
-		     <block type="wick_stop_sprite"></block>
 		 </category>
          <category name="Addons" toolboxitemid="categoryAddon" colour="50" id="addons">
              <button text="Add an addon..." callbackkey="addAddon"></button>

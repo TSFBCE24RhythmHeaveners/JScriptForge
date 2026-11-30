@@ -97,7 +97,7 @@
         <block type="logic_ternary"></block>
       </category>
       <category name="Loops (Blockly)" colour="32">
-        <block type="clear_timeout_hat"></block>
+		<block type="clear_timeout_hat"></block>
 		<block type="clear_timeout"></block>
 		<block type="clear_timeout_stop"></block>
         <block type="wait">
@@ -332,7 +332,7 @@
             <shadow type="text"><field name="TEXT">cba</field></shadow>
           </value>
         </block>
-        <block type="text_padleft">
+		<block type="text_padleft">
           <value name="target">
             <shadow type="text"><field name="TEXT">def</field></shadow>
           </value>
@@ -380,7 +380,7 @@
 		<block type="log"><value name="logtext"><shadow type="text"><field name="TEXT">abc</field></shadow></value></block>
 		<block type="console_warn"><value name="warn_text"><shadow type="text"><field name="TEXT">abc</field></shadow></value></block>
 		<block type="console_error"><value name="error_text"><shadow type="text"><field name="TEXT">abc</field></shadow></value></block>
-		<block type="console_info"><value name="info_text"><shadow type="text"><field name="TEXT">abc</field></shadow></value></block>
+	    <block type="console_info"><value name="info_text"><shadow type="text"><field name="TEXT">abc</field></shadow></value></block>
 		<block type="throw_error"><value name="error"><shadow type="text"><field name="TEXT">abc</field></shadow></value></block>
 		<block type="throw_error_end"><value name="error"><shadow type="text"><field name="TEXT">abc</field></shadow></value></block>
         <block type="text_prompt_ext">
@@ -455,7 +455,7 @@
           </value>
         </block>
         <block type="lists_sort"></block>
-        <block type="lists_make"></block>
+		<block type="lists_make"></block>
         <block type="lists_make_item"><value name="text"><shadow type="text"><field name="TEXT">abc</field></shadow></value></block>
         <block type="list_text"></block>
 		<block type="lists_reverse"></block>
@@ -499,12 +499,29 @@
           </shadow>
         </value>
 		  </block>
-		  </category>
+	  </category>
+		 <category name="Extras (Inputs)" colour="40">
+             <block type="openlink"><value name="OpenLinkURL"><shadow type="text"><field name="TEXT">URL</field></shadow></value></block>
+			 <block type="openlinknew"><value name="OpenLinkURLNew"><shadow type="text"><field name="TEXT">URL</field></shadow></value></block>
+			 <block type="openlinkself"><value name="OpenLinkURLSelf"><shadow type="text"><field name="TEXT">URL</field></shadow></value></block>
+         </category>
+		 <category name="Sounds (Inputs)" colour="320">
+			 <block type="scratch_play_sound"><value name="sound"><shadow type="text"><field name="TEXT">Meow.wav</field></shadow></value></block>
+			 <block type="speak"><value name="SpeakText"><shadow type="text"><field name="TEXT">abc</field></shadow></value></block>
+			 <block type="playnotegmidi"><value name="playnote"><shadow type="math_number"><field name="NUM">60</field></shadow></value></block>
+			 <block type="calculate_note_as_play_rate"><value name="convert note"><shadow type="math_number"><field name="NUM">60</field></shadow></value></block>
+		 </category>
+		 <category name="Wick Timeline" colour="0">
+		     <block type="wick_play_project"></block>
+		     <block type="wick_play_sprite"></block>
+		     <block type="wick_stop_project"></block>
+		     <block type="wick_stop_sprite"></block>
+		 </category>
       <category name="Controls" colour="30">
         <block type="clear_timeout_hat"></block>
 		<block type="clear_timeout"></block>
 		<block type="clear_timeout_stop"></block>
-		<block type="controls_repeat_ext"></block>
+        <block type="controls_repeat_ext"></block>
 		<block type="await_wait_seconds"></block>
 		<block type="wait_seconds_end"></block>
 		<block type="wait_seconds_do"></block>
@@ -595,7 +612,7 @@
                                      <block type="while"></block>
                                       <block type="geturl"></block>
                                        <block type="async"></block>
-                                        <block type="did_press_key_"></block>      
+                                        <block type="did_press_key_"></block>
          </category>
          <category name="Scratch Blocks" colour="320">
                           <block type="scratch_play_sound"></block>
@@ -609,23 +626,6 @@
              <block type="set_setting_sound_component"></block>
 			 <block type="playnotegmidi"></block>
 	         <block type="calculate_note_as_play_rate"></block>
-		 </category>
-		 <category name="Extras (Inputs)" colour="0">
-             <block type="openlink"><value name="OpenLinkURL"><shadow type="text"><field name="TEXT">URL</field></shadow></value></block>\
-			 <block type="openlinknew"><value name="OpenLinkURLNew"><shadow type="text"><field name="TEXT">URL</field></shadow></value></block>
-			 <block type="openlinkself"><value name="OpenLinkURLSelf"><shadow type="text"><field name="TEXT">URL</field></shadow></value></block>
-         </category>
-		 <category name="Sounds (Inputs)" colour="320">
-			 <block type="scratch_play_sound"><value name="sound"><shadow type="text"><field name="TEXT">Meow.wav</field></shadow></value></block>
-			 <block type="speak"><value name="SpeakText"><shadow type="text"><field name="TEXT">abc</field></shadow></value></block>
-			 <block type="playnotegmidi"><value name="playnote"><shadow type="math_number"><field name="NUM">60</field></shadow></value></block>
-			 <block type="calculate_note_as_play_rate"><value name="convert note"><shadow type="math_number"><field name="NUM">60</field></shadow></value></block>
-		 </category>
-		 <category name="Wick Timeline" colour="0">
-		     <block type="wick_play_project"></block>
-		     <block type="wick_play_sprite"></block>
-		     <block type="wick_stop_project"></block>
-		     <block type="wick_stop_sprite"></block>
 		 </category>
          <category name="Addons" toolboxitemid="categoryAddon" colour="50" id="addons">
              <button text="Add an addon..." callbackkey="addAddon"></button>

@@ -511,16 +511,6 @@
 			 <block type="playnotegmidi"><value name="playnote"><shadow type="math_number"><field name="NUM">60</field></shadow></value></block>
 			 <block type="calculate_note_as_play_rate"><value name="convert note"><shadow type="math_number"><field name="NUM">60</field></shadow></value></block>
 		 </category>
-		 <category name="Wick Timeline" colour="0">
-		     <block type="wick_play_project"></block>
-		     <block type="wick_play_sprite"></block>
-		     <block type="wick_stop_project"></block>
-		     <block type="wick_stop_sprite"></block>
-			 <block type="wick_go_play_project"><value name="frame"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
-			 <block type="wick_go_play_sprite"><value name="frame"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
-			 <block type="wick_go_stop_project"><value name="frame"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
-			 <block type="wick_go_stop_sprite"><value name="frame"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
-		 </category>
       <category name="Controls" colour="30">
         <block type="clear_timeout_hat"></block>
 		<block type="clear_timeout"></block>
@@ -622,6 +612,20 @@
                           <block type="scratch_join"></block>
                           <block type="or"></block>
          </category>
+		 <category name="Wick Editor Blocks" colour="0">
+		     <block type="wick_play_project"></block>
+		     <block type="wick_play_sprite"></block>
+		     <block type="wick_stop_project"></block>
+		     <block type="wick_stop_sprite"></block>
+			 <block type="wick_go_play_project"><value name="frame"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
+			 <block type="wick_go_play_sprite"><value name="frame"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
+			 <block type="wick_go_stop_project"><value name="frame"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
+			 <block type="wick_go_stop_sprite"><value name="frame"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
+			 <block type="wick_nextframe_project"></block>
+			 <block type="wick_nextframe_sprite"></block>
+			 <block type="wick_prevframe_project"></block>
+			 <block type="wick_prevframe_sprite"></block>
+		 </category>
          <category name="Sounds" colour="300">
              <block type="set_sound_component"></block>
              <block type="play_pause_sound_component"></block>

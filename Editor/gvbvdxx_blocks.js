@@ -845,7 +845,7 @@ Blockly.JavaScript['openlink'] = function(block) {
 Blockly.JavaScript['speak'] = function(block) {
   var value_speaktext = Blockly.JavaScript.valueToCode(block, 'SpeakText', Blockly.JavaScript.ORDER_ATOMIC);
   // TODO: Assemble JavaScript into code variable.
-  var code = '  let utterance = new SpeechSynthesisUtterance(' + value_speaktext + '); speechSynthesis.speak(utterance);\n';
+  var code = 'speechSynthesis.speak(' + value_speaktext + ');\n';
   return code;
 };
 Blockly.JavaScript['savefile'] = function(block) {

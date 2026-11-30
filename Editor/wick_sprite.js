@@ -13,7 +13,8 @@ Blockly.defineBlocksWithJsonArray([
   "nextStatement": null,
   "colour": 165,
   "tooltip": "Sets the current sprite's X-position.",
-  "helpUrl": ""
+  "helpUrl": "",
+  "inputsInline": false
 },{
   "type": "wick_ypos_set",
   "message0": "set y position to %1",
@@ -28,7 +29,8 @@ Blockly.defineBlocksWithJsonArray([
   "nextStatement": null,
   "colour": 165,
   "tooltip": "Sets the current sprite's Y-position.",
-  "helpUrl": ""
+  "helpUrl": "",
+  "inputsInline": false
 }
 ]);
 Blockly.JavaScript['wick_xpos_set'] = function(block) {

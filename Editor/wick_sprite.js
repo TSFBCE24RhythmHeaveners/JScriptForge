@@ -72,7 +72,7 @@ Blockly.defineBlocksWithJsonArray([
       "name": ""
     }
   ],
-  "output": "Number",
+  "output": null,
   "colour": 165,
   "tooltip": "The current sprite's X-position.",
   "helpUrl": "",
@@ -86,7 +86,7 @@ Blockly.defineBlocksWithJsonArray([
       "name": ""
     }
   ],
-  "output": "Number",
+  "output": null,
   "colour": 165,
   "tooltip": "The current sprite's Y-position.",
   "helpUrl": "",

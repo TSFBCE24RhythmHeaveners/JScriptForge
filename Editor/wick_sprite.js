@@ -72,7 +72,7 @@ Blockly.defineBlocksWithJsonArray([
       "name": ""
     }
   ],
-  "output": null,
+  "output": "Number",
   "colour": 165,
   "tooltip": "The current sprite's X-position.",
   "helpUrl": "",
@@ -86,7 +86,7 @@ Blockly.defineBlocksWithJsonArray([
       "name": ""
     }
   ],
-  "output": null,
+  "output": "Number",
   "colour": 165,
   "tooltip": "The current sprite's Y-position.",
   "helpUrl": "",
@@ -115,9 +115,9 @@ Blockly.JavaScript['wick_ypos_change'] = function(block) {
 };
 Blockly.JavaScript['wick_xpos'] = function(block) {
   var code = 'this.x';
-  return code;
+  return [code, Blockly.JavaScript.ORDER_NONE];
 };
 Blockly.JavaScript['wick_ypos'] = function(block) {
   var code = 'this.y';
-  return code;
+  return [code, Blockly.JavaScript.ORDER_NONE];
 };

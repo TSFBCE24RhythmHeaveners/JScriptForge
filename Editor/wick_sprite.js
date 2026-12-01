@@ -33,7 +33,7 @@ Blockly.defineBlocksWithJsonArray([
   "inputsInline": false
 },{
   "type": "wick_xpos_change",
-  "message0": "change x-position to %1",
+  "message0": "change x-position by %1",
   "args0": [
     {
       "type": "input_value",
@@ -49,7 +49,7 @@ Blockly.defineBlocksWithJsonArray([
   "inputsInline": false
 },{
   "type": "wick_ypos_change",
-  "message0": "change y-position to %1",
+  "message0": "change y-position by %1",
   "args0": [
     {
       "type": "input_value",
@@ -105,7 +105,7 @@ Blockly.JavaScript['wick_ypos_set'] = function(block) {
 };
 Blockly.JavaScript['wick_xpos_change'] = function(block) {
   var sprite_xpos_change = Blockly.JavaScript.valueToCode(block, 'xpos', javascript.Order.ATOMIC);
-  var code = 'this.x += (' + sprite_xpos_set + ');\n';
+  var code = 'this.x += (' + sprite_xpos_change + ');\n';
   return code;
 };
 Blockly.JavaScript['wick_ypos_change'] = function(block) {

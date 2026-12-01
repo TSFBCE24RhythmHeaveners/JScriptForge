@@ -109,6 +109,7 @@
 		</block>
 		<block type="await_wait_seconds"><value name="SECONDS"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
 		<block type="wait_seconds"><value name="seconds"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
+		<block type="wait_until"></block>
 		<block type="controls_repeat">
 		  <value name="TIMES">
             <shadow type="math_number">
@@ -614,21 +615,21 @@
          </category>
 		 <category name="(Wick) Timeline" colour="0">
 		     <block type="wick_play_project"></block>
-		     <block type="wick_play_object"></block>
+		     <block type="wick_play_sprite"></block>
 		     <block type="wick_stop_project"></block>
-		     <block type="wick_stop_object"></block>
+		     <block type="wick_stop_sprite"></block>
 			 <block type="wick_go_play_project"><value name="frame"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
-			 <block type="wick_go_play_object"><value name="frame"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
+			 <block type="wick_go_play_sprite"><value name="frame"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
 			 <block type="wick_go_stop_project"><value name="frame"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
-			 <block type="wick_go_stop_object"><value name="frame"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
+			 <block type="wick_go_stop_sprite"><value name="frame"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
 			 <block type="wick_nextframe_project"></block>
-			 <block type="wick_nextframe_object"></block>
+			 <block type="wick_nextframe_sprite"></block>
 			 <block type="wick_prevframe_project"></block>
-			 <block type="wick_prevframe_object"></block>
+			 <block type="wick_prevframe_sprite"></block>
 		 </category>
-		 <category name="(Wick) Object" colour="165">
-		     <block type="wick_horz_set"><value name="xposition"><shadow type="math_number"><field name="NUM">0</field></shadow></value></block>
-			 <block type="wick_vert_set"><value name="yposition"><shadow type="math_number"><field name="NUM">0</field></shadow></value></block>
+		 <category name="(Wick) Sprite" colour="165">
+		     <block type="wick_xpos_set"><value name="xpos"><shadow type="math_number"><field name="NUM">0</field></shadow></value></block>
+			 <block type="wick_ypos_set"><value name="ypos"><shadow type="math_number"><field name="NUM">0</field></shadow></value></block>
 		 </category>
          <category name="Sounds" colour="300">
              <block type="set_sound_component"></block>
@@ -810,10 +811,11 @@ Blockly.Xml.domToWorkspace(xml, workspace);
    <script src="gvbvdxx_blocks.js"></script>
    <script src="URLsettings.js"></script>
    <script src="wick_timeline.js"></script>
-   <script src="wick_object.js"></script>
+   <script src="wick_sprite.js"></script>
    <script src="notnull.js"></script>
    <script src="openlinkblankself.js"></script>
    <script src="waitseconds.js"></script>
+   <script src="waituntil.js"></script>
    <script src="moretextoperations.js"></script>
    <script src="throwerror.js"></script>
    <script src="clear_timeout.js"></script>

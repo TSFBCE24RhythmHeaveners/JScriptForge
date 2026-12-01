@@ -34,7 +34,7 @@ Blockly.defineBlocksWithJsonArray([
 },
 ]);
 Blockly.JavaScript['wick_xpos_set'] = function(block) {
-  var sprite_xposition_set = Blockly.JavaScript.valueToCode(block, 'xpos', javascript.Order.ATOMIC);
+  var sprite_xpos_set = Blockly.JavaScript.valueToCode(block, 'xpos', javascript.Order.ATOMIC);
   var code = 'this.x = (' + sprite_xpos_set + ');\n';
   return code;
 };

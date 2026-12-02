@@ -1,7 +1,7 @@
 Blockly.defineBlocksWithJsonArray([
 {
   "type": "strict_equals",
-  "tooltip": "Return true if both inputs exactly equal each other.",
+  "tooltip": "≡: Return true if both inputs exactly equal each other. \n ≢: Return true if both inputs are not exactly equal to each other.",
   "helpUrl": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Strict_equality",
   "message0": "%1 %2 %3 %4",
   "args0": [

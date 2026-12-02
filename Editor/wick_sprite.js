@@ -306,7 +306,7 @@ Blockly.defineBlocksWithJsonArray([
   "colour": 165,
   "tooltip": "Sets the current sprite's opacity.",
   "helpUrl": "",
-  "inputsInline": true
+  "inputsInline": false
 },
 {
   "type": "wick_opacity_change",
@@ -321,9 +321,9 @@ Blockly.defineBlocksWithJsonArray([
   "previousStatement": null,
   "nextStatement": null,
   "colour": 165,
-  "tooltip": "Sets the current sprite's opacity.",
+  "tooltip": "Increases the current sprite's opacity.",
   "helpUrl": "",
-  "inputsInline": true
+  "inputsInline": false
 },
 {
   "type": "wick_opacity_show",
@@ -337,7 +337,7 @@ Blockly.defineBlocksWithJsonArray([
   "previousStatement": null,
   "nextStatement": null,
   "colour": 165,
-  "tooltip": "Starts the project's timeline.",
+  "tooltip": "Shows the current sprite without deleting itself.",
   "helpUrl": "",
   "inputsInline": false
 },
@@ -353,7 +353,7 @@ Blockly.defineBlocksWithJsonArray([
   "previousStatement": null,
   "nextStatement": null,
   "colour": 165,
-  "tooltip": "Starts the project's timeline.",
+  "tooltip": "Hides the current sprite without deleting itself.",
   "helpUrl": "",
   "inputsInline": false
 },
@@ -368,7 +368,7 @@ Blockly.defineBlocksWithJsonArray([
   ],
   "output": "Number",
   "colour": 165,
-  "tooltip": "The current sprite's X-stretch.",
+  "tooltip": "The current sprite's opacity.",
   "helpUrl": "",
   "inputsInline": true
 }

@@ -252,8 +252,7 @@ Blockly.zelos.ConstantProvider = function() {
   /**
    * @override
    */
-  this.FIELD_TEXT_FONTFAMILY =
-    '"FreeSans", "Helvetica Neue", "Segoe UI", Helvetica, sans-serif';
+  this.FIELD_TEXT_FONTFAMILY = 'FreeSans, "Helvetica Neue", Helvetica, "Segoe UI", sans-serif';
 
   /**
    * @override

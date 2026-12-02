@@ -6,6 +6,6 @@ Blockly.defineBlocksWithJsonArray([{
     "helpUrl": ""
     "colour": 210
 }]);
-Blockly.JavaScript['logic_true'] = function(block) {
+Blockly.JavaScript['logic_valid'] = function(block) {
   return ['true', Blockly.JavaScript.ORDER_ATOMIC];
 };

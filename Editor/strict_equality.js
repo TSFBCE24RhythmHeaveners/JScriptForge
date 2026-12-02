@@ -37,9 +37,9 @@ Blockly.defineBlocksWithJsonArray([
 }
 ]);
 Blockly.JavaScript['strict_equals'] = function(block) {
-  var value_valueone = generator.valueToCode(block, 'valueone', Order.ATOMIC);
+  var value_valueone = generator.valueToCode(block, 'valueone', Blockly.JavaScript.ORDER_ATOMIC);
   var dropdown_equaltype = block.getFieldValue('equaltype');
-  var value_valuetwo = generator.valueToCode(block, 'valuetwo', Order.ATOMIC);
+  var value_valuetwo = generator.valueToCode(block, 'valuetwo', Blockly.JavaScript.ORDER_ATOMIC);
   var code = ''+ value_valueone + ' ' + dropdown_equaltype + ' '+ value_valuetwo + '';
   return [code, Blockly.JavaScript.ORDER_NONE];
 }

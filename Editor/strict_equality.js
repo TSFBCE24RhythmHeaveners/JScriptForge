@@ -37,9 +37,9 @@ Blockly.defineBlocksWithJsonArray([
 }
 ]);
 Blockly.JavaScript['strict_equals'] = function(block) {
-  var value_valueone = Blockly.JavaScript.valueToCode(block, 'valueone', Blockly.JavaScript.ORDER_ATOMIC);
+  var value_valueone = Blockly.JavaScript.valueToCode(block, 'valueone', Blockly.JavaScript.ORDER_ATOMIC) || '0';
   var dropdown_equaltype = block.getFieldValue('equaltype');
-  var value_valuetwo = Blockly.JavaScript.valueToCode(block, 'valuetwo', Blockly.JavaScript.ORDER_ATOMIC);
+  var value_valuetwo = Blockly.JavaScript.valueToCode(block, 'valuetwo', Blockly.JavaScript.ORDER_ATOMIC) || '0';
   var code = ''+ value_valueone + ' ' + dropdown_equaltype + ' '+ value_valuetwo + '';
   return [code, Blockly.JavaScript.ORDER_NONE];
 }

@@ -18,7 +18,7 @@ Blockly.defineBlocksWithJsonArray([
   "type": "wait_seconds",
   "tooltip": "Wait for a specific amount of seconds",
   "helpUrl": "https://www.sitepoint.com/delay-sleep-pause-wait/",
-  "message0": "wait %1 seconds %2 do %3",
+  "message0": "wait for %1 seconds %2 do %3",
   "args0": [
     {
       "type": "input_value",
@@ -40,7 +40,7 @@ Blockly.defineBlocksWithJsonArray([
   "type": "wait_seconds_alt",
   "tooltip": "Wait for a specific amount of seconds",
   "helpUrl": "https://www.sitepoint.com/delay-sleep-pause-wait/",
-  "message0": "wait %1 seconds %2 do %3",
+  "message0": "wait for %1 seconds %2 do %3",
   "args0": [
     {
       "type": "input_value",

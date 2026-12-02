@@ -240,7 +240,7 @@ Blockly.defineBlocksWithJsonArray([
   "colour": 165,
   "tooltip": "Sets the current sprite's angle.",
   "helpUrl": "",
-  "inputsInline": false
+  "inputsInline": true
 },
 {
   "type": "wick_angle_right",
@@ -257,7 +257,7 @@ Blockly.defineBlocksWithJsonArray([
   "colour": 165,
   "tooltip": "Increases the current sprite's angle clockwise.",
   "helpUrl": "",
-  "inputsInline": false
+  "inputsInline": true
 },
 {
   "type": "wick_angle_left",
@@ -274,7 +274,7 @@ Blockly.defineBlocksWithJsonArray([
   "colour": 165,
   "tooltip": "Increases the current sprite's angle counter-clockwise.",
   "helpUrl": "",
-  "inputsInline": false
+  "inputsInline": true
 },
 {
   "type": "wick_angle",
@@ -289,7 +289,7 @@ Blockly.defineBlocksWithJsonArray([
   "colour": 165,
   "tooltip": "The current sprite's X-stretch.",
   "helpUrl": "",
-  "inputsInline": false
+  "inputsInline": true
 }
 ]);
 Blockly.JavaScript['wick_xpos_set'] = function(block) {

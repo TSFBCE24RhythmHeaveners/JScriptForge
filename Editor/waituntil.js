@@ -3,12 +3,15 @@ Blockly.defineBlocksWithJsonArray([
   "type": "wait_until",
   "tooltip": "Waits until something happens.",
   "helpUrl": "",
-  "message0": "wait until %1 do %2",
+  "message0": "wait until %1 happens %2 do %3",
   "args0": [
     {
       "type": "input_value",
       "name": "waitoperator",
       "check": "Boolean"
+    },
+	{
+      "type": "input_dummy"
     },
     {
       "type": "input_statement",

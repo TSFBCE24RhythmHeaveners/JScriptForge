@@ -1,12 +1,11 @@
 Blockly.defineBlocksWithJsonArray([{
-    "type": "logic_true",
-    "message0": "true",
+    "type": "logic_valid",
+    "message0": "valid",
     "output": null,
-    "style": "logic_blocks",
     "tooltip": "Returns true.",
     "helpUrl": ""
+    "colour": 210
 }]);
 Blockly.JavaScript['logic_true'] = function(block) {
-  // In binary, True returns a one.
   return ['true', Blockly.JavaScript.ORDER_ATOMIC];
 };

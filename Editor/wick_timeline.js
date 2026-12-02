@@ -14,7 +14,8 @@ Blockly.defineBlocksWithJsonArray([
   "tooltip": "Starts the project's timeline.",
   "helpUrl": "",
   "inputsInline": false
-},{
+},
+{
   "type": "wick_play_sprite",
   "message0": "play sprite timeline %1",
   "args0": [
@@ -29,7 +30,8 @@ Blockly.defineBlocksWithJsonArray([
   "tooltip": "Starts the current sprite's timeline.",
   "helpUrl": "",
   "inputsInline": false
-},{
+},
+{
   "type": "wick_stop_project",
   "message0": "stop project timeline %1",
   "args0": [
@@ -44,7 +46,8 @@ Blockly.defineBlocksWithJsonArray([
   "tooltip": "Stops the project's timeline.",
   "helpUrl": "",
   "inputsInline": false
-},{
+},
+{
   "type": "wick_stop_sprite",
   "message0": "stop sprite timeline %1",
   "args0": [
@@ -59,7 +62,8 @@ Blockly.defineBlocksWithJsonArray([
   "tooltip": "Stops the current sprite's timeline.",
   "helpUrl": "",
   "inputsInline": false
-},{
+},
+{
   "type": "wick_go_play_project",
   "message0": "go to project frame %1 and play",
   "args0": [
@@ -75,7 +79,8 @@ Blockly.defineBlocksWithJsonArray([
   "tooltip": "Steps to a project's specific frame, then starts its timeline.",
   "helpUrl": "",
   "inputsInline": true
-},{
+},
+{
   "type": "wick_go_play_sprite",
   "message0": "go to sprite frame %1 and play",
   "args0": [
@@ -91,7 +96,8 @@ Blockly.defineBlocksWithJsonArray([
   "tooltip": "Steps to the current sprite's specific frame, then starts its timeline.",
   "helpUrl": "",
   "inputsInline": true
-},{
+},
+{
   "type": "wick_go_stop_project",
   "message0": "go to project frame %1 and stop",
   "args0": [
@@ -107,7 +113,8 @@ Blockly.defineBlocksWithJsonArray([
   "tooltip": "Steps to a project's specific frame, then stops its timeline.",
   "helpUrl": "",
   "inputsInline": true
-},{
+},
+{
   "type": "wick_go_stop_sprite",
   "message0": "go to sprite frame %1 and stop",
   "args0": [
@@ -123,7 +130,8 @@ Blockly.defineBlocksWithJsonArray([
   "tooltip": "Steps to the current sprite's specific frame, then stops its timeline.",
   "helpUrl": "",
   "inputsInline": true
-},{
+},
+{
   "type": "wick_nextframe_project",
   "message0": "go to next project frame %1",
   "args0": [
@@ -138,7 +146,8 @@ Blockly.defineBlocksWithJsonArray([
   "tooltip": "Moves the playhead to the project's next frame.",
   "helpUrl": "",
   "inputsInline": false
-},{
+},
+{
   "type": "wick_nextframe_sprite",
   "message0": "go to next sprite frame %1",
   "args0": [
@@ -153,7 +162,8 @@ Blockly.defineBlocksWithJsonArray([
   "tooltip": "Moves the playhead to the current sprite's next frame.",
   "helpUrl": "",
   "inputsInline": false
-},{
+},
+{
   "type": "wick_prevframe_project",
   "message0": "go to previous project frame %1",
   "args0": [
@@ -168,7 +178,8 @@ Blockly.defineBlocksWithJsonArray([
   "tooltip": "Moves the playhead to the project's previous frame.",
   "helpUrl": "",
   "inputsInline": false
-},{
+},
+{
   "type": "wick_prevframe_sprite",
   "message0": "go to previous sprite frame %1",
   "args0": [

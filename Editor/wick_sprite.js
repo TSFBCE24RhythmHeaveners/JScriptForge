@@ -290,6 +290,87 @@ Blockly.defineBlocksWithJsonArray([
   "tooltip": "The current sprite's X-stretch.",
   "helpUrl": "",
   "inputsInline": true
+},
+{
+  "type": "wick_opacity_set",
+  "message0": "set opacity to %1",
+  "args0": [
+    {
+      "type": "input_value",
+      "name": "opacity",
+      "check": "Number"
+    }
+  ],
+  "previousStatement": null,
+  "nextStatement": null,
+  "colour": 165,
+  "tooltip": "Sets the current sprite's opacity.",
+  "helpUrl": "",
+  "inputsInline": true
+},
+{
+  "type": "wick_opacity_change",
+  "message0": "change opacity by %1",
+  "args0": [
+    {
+      "type": "input_value",
+      "name": "opacity",
+      "check": "Number"
+    }
+  ],
+  "previousStatement": null,
+  "nextStatement": null,
+  "colour": 165,
+  "tooltip": "Sets the current sprite's opacity.",
+  "helpUrl": "",
+  "inputsInline": true
+},
+{
+  "type": "wick_opacity_show",
+  "message0": "show %1",
+  "args0": [
+    {
+      "type": "input_dummy",
+      "name": ""
+    }
+  ],
+  "previousStatement": null,
+  "nextStatement": null,
+  "colour": 165,
+  "tooltip": "Starts the project's timeline.",
+  "helpUrl": "",
+  "inputsInline": false
+},
+{
+  "type": "wick_opacity_hide",
+  "message0": "hide %1",
+  "args0": [
+    {
+      "type": "input_dummy",
+      "name": ""
+    }
+  ],
+  "previousStatement": null,
+  "nextStatement": null,
+  "colour": 165,
+  "tooltip": "Starts the project's timeline.",
+  "helpUrl": "",
+  "inputsInline": false
+},
+{
+  "type": "wick_opacity",
+  "message0": "current angle %1",
+  "args0": [
+    {
+      "type": "input_dummy",
+      "name": ""
+    }
+  ],
+  "output": "Number",
+  "colour": 165,
+  "tooltip": "The current sprite's X-stretch.",
+  "helpUrl": "",
+  "inputsInline": true
 }
 ]);
 Blockly.JavaScript['wick_xpos_set'] = function(block) {
@@ -358,20 +439,42 @@ Blockly.JavaScript['wick_yscale'] = function(block) {
 };
 Blockly.JavaScript['wick_angle_set'] = function(block) {
   var sprite_angle_set = Blockly.JavaScript.valueToCode(block, 'angle', javascript.Order.ATOMIC);
-  var code = 'this.rotation = (' + sprite_angle_set + ');';
+  var code = 'this.rotation = (' + sprite_angle_set + ');\n';
   return code;
 };
 Blockly.JavaScript['wick_angle_right'] = function(block) {
   var sprite_angle_right = Blockly.JavaScript.valueToCode(block, 'angle', javascript.Order.ATOMIC);
-  var code = 'this.rotation += (' + sprite_angle_right + ');';
+  var code = 'this.rotation += (' + sprite_angle_right + ');\n';
   return code;
 };
 Blockly.JavaScript['wick_angle_left'] = function(block) {
   var sprite_angle_left = Blockly.JavaScript.valueToCode(block, 'angle', javascript.Order.ATOMIC);
-  var code = 'this.rotation -= (' + sprite_angle_left + ');';
+  var code = 'this.rotation -= (' + sprite_angle_left + ');\n';
   return code;
 };
 Blockly.JavaScript['wick_angle'] = function(block) {
   var code = 'this.rotation';
+  return [code, Blockly.JavaScript.ORDER_NONE];
+};
+Blockly.JavaScript['wick_opacity_set'] = function(block) {
+  var sprite_opacity_set = Blockly.JavaScript.valueToCode(block, 'opacity', javascript.Order.ATOMIC);
+  var code = 'this.opacity = (' + sprite_opacity_set + ');\n';
+  return code;
+};
+Blockly.JavaScript['wick_opacity_change'] = function(block) {
+  var sprite_opacity_right = Blockly.JavaScript.valueToCode(block, 'opacity', javascript.Order.ATOMIC);
+  var code = 'this.opacity += (' + sprite_opacity_change + ');\n';
+  return code;
+};
+Blockly.JavaScript['wick_opacity_show'] = function(block) {
+  var code = 'this.opacity = 1;\n';
+  return code;
+};
+Blockly.JavaScript['wick_opacity_hide'] = function(block) {
+  var code = 'this.opacity = 0;\n';
+  return code;
+};
+Blockly.JavaScript['wick_opacity'] = function(block) {
+  var code = 'this.opacity';
   return [code, Blockly.JavaScript.ORDER_NONE];
 };

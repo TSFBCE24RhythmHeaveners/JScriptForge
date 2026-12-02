@@ -358,17 +358,17 @@ Blockly.JavaScript['wick_yscale'] = function(block) {
 };
 Blockly.JavaScript['wick_angle_set'] = function(block) {
   var sprite_angle_set = Blockly.JavaScript.valueToCode(block, 'angle', javascript.Order.ATOMIC);
-  var code = 'this.rotation = (' + sprite_angle_set + ')';
+  var code = 'this.rotation = (' + sprite_angle_set + ');';
   return code;
 };
 Blockly.JavaScript['wick_angle_right'] = function(block) {
   var sprite_angle_right = Blockly.JavaScript.valueToCode(block, 'angle', javascript.Order.ATOMIC);
-  var code = 'this.rotation += (' + sprite_angle_right + ')';
+  var code = 'this.rotation += (' + sprite_angle_right + ');';
   return code;
 };
 Blockly.JavaScript['wick_angle_left'] = function(block) {
   var sprite_angle_left = Blockly.JavaScript.valueToCode(block, 'angle', javascript.Order.ATOMIC);
-  var code = 'this.rotation -= (' + sprite_angle_left + ')';
+  var code = 'this.rotation -= (' + sprite_angle_left + ');';
   return code;
 };
 Blockly.JavaScript['wick_angle'] = function(block) {

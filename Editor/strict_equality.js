@@ -1,7 +1,7 @@
 Blockly.defineBlocksWithJsonArray([
 {
   "type": "strict_equals",
-  "tooltip": "Checks whether its two operands are equal, returning a Boolean result.",
+  "tooltip": "Return true if both inputs exactly equal each other.",
   "helpUrl": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Strict_equality",
   "message0": "%1 %2 %3 %4",
   "args0": [

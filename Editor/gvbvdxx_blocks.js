@@ -229,8 +229,7 @@ Blockly.defineBlocksWithJsonArray([
     }
   ],
   "previousStatement": null,
-  "nextStatement": null,
-  "colour": 65,
+  "colour": 120,
   "tooltip": "Wait for a specific amount of milliseconds",
   "helpUrl": "https://www.sitepoint.com/delay-sleep-pause-wait/"
 },

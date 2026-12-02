@@ -463,7 +463,7 @@ Blockly.JavaScript['wick_opacity_set'] = function(block) {
 };
 Blockly.JavaScript['wick_opacity_change'] = function(block) {
   var sprite_opacity_right = Blockly.JavaScript.valueToCode(block, 'opacity', javascript.Order.ATOMIC);
-  var code = 'this.opacity += ((' + sprite_opacity_change + ') / 100);\n';
+  var code = 'this.opacity += (' + sprite_opacity_change + ' / 100);\n';
   return code;
 };
 Blockly.JavaScript['wick_opacity_show'] = function(block) {

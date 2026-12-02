@@ -194,7 +194,8 @@ Blockly.defineBlocksWithJsonArray([
   "tooltip": "Increases the current sprite's Y-stretch.",
   "helpUrl": "",
   "inputsInline": false
-},{
+},
+{
   "type": "wick_xscale",
   "message0": "current x-stretch %1",
   "args0": [
@@ -221,6 +222,72 @@ Blockly.defineBlocksWithJsonArray([
   "output": "Number",
   "colour": 165,
   "tooltip": "The current sprite's Y-stretch.",
+  "helpUrl": "",
+  "inputsInline": false
+},
+{
+  "type": "wick_angle_set",
+  "message0": "set angle to %1 °",
+  "args0": [
+    {
+      "type": "input_value",
+      "name": "angle",
+      "check": "Number"
+    }
+  ],
+  "previousStatement": null,
+  "nextStatement": null,
+  "colour": 165,
+  "tooltip": "Sets the current sprite's angle.",
+  "helpUrl": "",
+  "inputsInline": false
+},
+{
+  "type": "wick_angle_right",
+  "message0": "rotate forward by %1 °",
+  "args0": [
+    {
+      "type": "input_value",
+      "name": "angle",
+      "check": "Number"
+    }
+  ],
+  "previousStatement": null,
+  "nextStatement": null,
+  "colour": 165,
+  "tooltip": "Increases the current sprite's angle clockwise.",
+  "helpUrl": "",
+  "inputsInline": false
+},
+{
+  "type": "wick_angle_left",
+  "message0": "rotate backward by %1 °",
+  "args0": [
+    {
+      "type": "input_value",
+      "name": "angle",
+      "check": "Number"
+    }
+  ],
+  "previousStatement": null,
+  "nextStatement": null,
+  "colour": 165,
+  "tooltip": "Increases the current sprite's angle counter-clockwise.",
+  "helpUrl": "",
+  "inputsInline": false
+},
+{
+  "type": "wick_angle",
+  "message0": "current angle %1",
+  "args0": [
+    {
+      "type": "input_dummy",
+      "name": ""
+    }
+  ],
+  "output": "Number",
+  "colour": 165,
+  "tooltip": "The current sprite's X-stretch.",
   "helpUrl": "",
   "inputsInline": false
 }
@@ -287,5 +354,24 @@ Blockly.JavaScript['wick_xscale'] = function(block) {
 };
 Blockly.JavaScript['wick_yscale'] = function(block) {
   var code = 'this.scaleY';
+  return [code, Blockly.JavaScript.ORDER_NONE];
+};
+Blockly.JavaScript['wick_angle_set'] = function(block) {
+  var sprite_angle_set = Blockly.JavaScript.valueToCode(block, 'angle', javascript.Order.ATOMIC);
+  var code = 'this.rotation = (' + sprite_angle_set + ')';
+  return code;
+};
+Blockly.JavaScript['wick_angle_right'] = function(block) {
+  var sprite_angle_right = Blockly.JavaScript.valueToCode(block, 'angle', javascript.Order.ATOMIC);
+  var code = 'this.rotation += (' + sprite_angle_right + ')';
+  return code;
+};
+Blockly.JavaScript['wick_angle_left'] = function(block) {
+  var sprite_angle_left = Blockly.JavaScript.valueToCode(block, 'angle', javascript.Order.ATOMIC);
+  var code = 'this.rotation -= (' + sprite_angle_left + ')';
+  return code;
+};
+Blockly.JavaScript['wick_angle'] = function(block) {
+  var code = 'this.rotation';
   return [code, Blockly.JavaScript.ORDER_NONE];
 };

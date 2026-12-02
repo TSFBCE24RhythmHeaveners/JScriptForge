@@ -100,6 +100,7 @@
 		<block type="clear_timeout_hat"></block>
 		<block type="clear_timeout"></block>
 		<block type="clear_timeout_stop"></block>
+		<block type="await_wait_seconds"><value name="SECONDS"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
         <block type="wait">
 		  <value name="time">
             <shadow type="math_number">
@@ -107,7 +108,6 @@
             </shadow>
           </value>
 		</block>
-		<block type="await_wait_seconds"><value name="SECONDS"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
 		<block type="wait_seconds"><value name="seconds"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
 		<block type="wait_until"></block>
 	    <block type="controls_repeat_ext">

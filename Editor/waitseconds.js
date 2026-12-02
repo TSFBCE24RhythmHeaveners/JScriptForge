@@ -146,7 +146,7 @@ Blockly.JavaScript['await_wait_seconds'] = function(block) {
 Blockly.JavaScript['wait_seconds'] = function(block)  {
   var value_seconds = Blockly.JavaScript.valueToCode(block, 'seconds', Blockly.JavaScript.ORDER_ATOMIC);
   var statements_statement = Blockly.JavaScript.statementToCode(block, 'statement');
-  var code = 'setTimeout(() => {  ' + statements_statement + ' },((' + value_seconds + ') * 1000));\n';
+  var code = 'setTimeout(() => {  ' + statements_statement + ' },(' + value_seconds + ' * 1000));\n';
   return code;
 };
 Blockly.JavaScript['wait_seconds_alt'] = function(block)  {

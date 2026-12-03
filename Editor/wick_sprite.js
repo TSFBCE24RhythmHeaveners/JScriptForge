@@ -359,7 +359,7 @@ Blockly.defineBlocksWithJsonArray([
 },
 {
   "type": "wick_opacity",
-  "message0": "current angle %1",
+  "message0": "current opacity %1",
   "args0": [
     {
       "type": "input_dummy",

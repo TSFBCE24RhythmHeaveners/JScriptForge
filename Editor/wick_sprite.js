@@ -703,6 +703,109 @@ Blockly.defineBlocksWithJsonArray([
   "tooltip": "The current sprite or the parent of said sprite frame's number.",
   "helpUrl": "",
   "inputsInline": true
+},
+{
+  "type": "wick_make_clone",
+  "message0": "create clone of %1,
+  "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
+    }
+  ],
+  "previousStatement": null,
+  "nextStatement": null,
+  "colour": 0,
+  "tooltip": "Creates a clone of the current sprite or the parent of said sprite.",
+  "helpUrl": "",
+  "inputsInline": false
+},
+{
+  "type": "wick_count_clones",
+  "message0": "how much clones %1 has",
+  "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
+    }
+  ],
+  "output": "Number",
+  "colour": 165,
+  "tooltip": "Counts the clones of the current sprite or the parent of said sprite.",
+  "helpUrl": "",
+  "inputsInline": true
+},
+{
+  "type": "wick_text_change",
+  "message0": "change text object %1 's text to %2 ",
+  "args0": [
+    {
+      "type": "input_value",
+      "name": "text_object_name",
+      "check": null
+    },
+    {
+      "type": "input_value",
+      "name": "text_target_change",
+      "check": null
+    }
+  ],
+  "previousStatement": null,
+  "nextStatement": null,
+  "colour": 165,
+  "tooltip": "Changes what a text object says.",
+  "helpUrl": "",
+  "inputsInline": true
+},
+{
+  "type": "wick_hits",
+  "message0": "%1 is touching %2",
+  "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
+    },
+    {
+      "type": "input_value",
+      "name": "hitting",
+      "check": null
+    }
+  ],
+  "previousStatement": null,
+  "colour": 0,
+  "tooltip": "Determine if two objects hit each other,",
+  "helpUrl": "",
+  "inputsInline": false
 }
 ]);
 Blockly.JavaScript['wick_xpos_set'] = function(block) {
@@ -841,5 +944,27 @@ Blockly.JavaScript['wick_frame_name'] = function(block) {
 Blockly.JavaScript['wick_frame_number'] = function(block) {
   var dropdown_target = block.getFieldValue('target');
   var code = '' + dropdown_target + '' + 'currentFrameNumber';
+  return [code, Blockly.JavaScript.ORDER_NONE];
+};
+Blockly.JavaScript['wick_make_clone'] = function(block) {
+  var dropdown_target = block.getFieldValue('target');
+  var code = '' + dropdown_target + '' + 'clone();\n';
+  return code;
+};
+Blockly.JavaScript['wick_count_clones'] = function(block) {
+  var dropdown_target = block.getFieldValue('target');
+  var code = '' + dropdown_target + '' + 'clones';
+  return [code, Blockly.JavaScript.ORDER_NONE];
+};
+Blockly.JavaScript['wick_text_change'] = function(block) {
+  var text_object_name = Blockly.JavaScript.valueToCode(block, 'text_object_name', javascript.Order.ATOMIC);
+  var text_target_change = Blockly.JavaScript.valueToCode(block, 'text_target_change', javascript.Order.ATOMIC);
+  var code = '' + text_object_name + '' + 'setText(' + text_target_change + ')';
+  return [code, Blockly.JavaScript.ORDER_NONE];
+};
+Blockly.JavaScript['wick_hits'] = function(block) {
+  var dropdown_target = block.getFieldValue('target');
+  var value_hitting = Blockly.JavaScript.valueToCode(block, 'xscale', javascript.Order.ATOMIC);
+  var code = '' + dropdown_target + '' + 'hits(' + value_hitting + ')';
   return [code, Blockly.JavaScript.ORDER_NONE];
 };

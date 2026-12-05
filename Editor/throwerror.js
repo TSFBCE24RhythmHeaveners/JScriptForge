@@ -9,13 +9,12 @@ Blockly.defineBlocksWithJsonArray([
     }
   ],
   "previousStatement": null,
-  "nextStatement": null,
   "colour": 120,
-  "tooltip": "Throws an error, and indicates the end of the script.",
+  "tooltip": "Throws an error.",
   "helpUrl": "",
   "inputsInline": false
 },{
-  "type": "throw_error_end",
+  "type": "throw_error_alt",
   "message0": "end by throwing error %1",
   "args0": [
     {
@@ -24,6 +23,7 @@ Blockly.defineBlocksWithJsonArray([
     }
   ],
   "previousStatement": null,
+  "nextStatement": null,
   "colour": 120,
   "tooltip": "Throws an error.",
   "helpUrl": "",
@@ -35,7 +35,7 @@ Blockly.JavaScript['throw_error'] = function(block) {
   var code = 'throw new Error (' + value_error + ');\n';
   return code;
 };
-Blockly.JavaScript['throw_error_end'] = function(block) {
+Blockly.JavaScript['throw_error_alt'] = function(block) {
   var value_error = Blockly.JavaScript.valueToCode(block, 'error', javascript.Order.ATOMIC);
   var code = 'throw new Error (' + value_error + ');\n';
   return code;

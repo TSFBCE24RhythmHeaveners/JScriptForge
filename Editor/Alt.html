@@ -380,7 +380,6 @@
 		<block type="console_error"><value name="error_text"><shadow type="text"><field name="TEXT">abc</field></shadow></value></block>
 	    <block type="console_info"><value name="info_text"><shadow type="text"><field name="TEXT">abc</field></shadow></value></block>
 		<block type="throw_error"><value name="error"><shadow type="text"><field name="TEXT">abc</field></shadow></value></block>
-		<block type="throw_error_end"><value name="error"><shadow type="text"><field name="TEXT">abc</field></shadow></value></block>
         <block type="text_prompt_ext">
           <value name="TEXT">
             <shadow type="text">
@@ -618,6 +617,7 @@
 			 <block type="wick_nextframe"></block>
 			 <block type="wick_prevframe"></block>
 		 </category>
+		 </category>
 		 <category name="(Wick) Sprite" colour="165">
 		     <block type="wick_xpos_set"><value name="xpos"><shadow type="math_number"><field name="NUM">0</field></shadow></value></block>
 			 <block type="wick_xpos_change"><value name="xpos"><shadow type="math_number"><field name="NUM">10</field></shadow></value></block>
@@ -644,6 +644,10 @@
 			 <block type="wick_opacity"></block>
 			 <block type="wick_frame_name"></block>
 			 <block type="wick_frame_number"></block>
+			 <block type="wick_make_clone"></block>
+			 <block type="wick_count_clones"></block>
+			 <block type="wick_text_change"><value name="text_object_name"><shadow type="text"><field name="TEXT">textname</field></shadow></value><value name="text_target_change"><shadow type="text"><field name="TEXT">abc</field></shadow></value></block><block type="wick_text_change"><value name="text_object_name"><shadow type="text"><field name="TEXT">textname</field></shadow></value><value name="text_target_change"><shadow type="text"><field name="TEXT">abc</field></shadow></value></block>
+			 <block type="wick_hits"><value name="hitting"><shadow type="text"><field name="TEXT">sprite</field></shadow></value></block>
 		 </category>
          <category name="Sounds" colour="300">
              <block type="set_sound_component"></block>

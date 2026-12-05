@@ -62,6 +62,6 @@ Blockly.JavaScript['something_brackets'] = function(block) {
 Blockly.JavaScript['scratch_pick_random'] = function(block) {
   var value_smallest = Blockly.JavaScript.valueToCode(block, 'smallest', javascript.Order.ATOMIC);
   var value_largest = Blockly.JavaScript.valueToCode(block, 'largest', javascript.Order.ATOMIC);
-  var code = 'Math.floor(Math.random() * (' + value_largest + ' - (' + value_smallest + ' - (1 + Math.random() / 2)))) + ' + value_smallest + ')';
+  var code = 'Math.floor(Math.random() * (' + value_largest + ' - (' + value_smallest + ' - (Math.random() + 0.5;))) + ' + value_smallest + ')';
   return [code, Blockly.JavaScript.ORDER_ATOMIC];
 };

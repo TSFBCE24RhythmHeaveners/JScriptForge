@@ -8,6 +8,38 @@ Blockly.defineBlocksWithJsonArray([
     "colour": 210
 },
 {
+    "type": "math_niche_constant",
+    "message0": "%1",
+	"args0": [
+    {
+      "type": "field_dropdown",
+      "name": "niche_constant",
+      "options": [
+        [
+          "ε",
+          "Number.EPSILON"
+        ],
+		[
+          "-ε",
+          "(0 - Number.EPSILON)"
+        ],
+        [
+          "-∞",
+          "-Infinity"
+        ],
+		[
+          "NaN",
+          "Number.NaN"
+        ]
+      ]
+    }
+    ],
+    "output": null,
+    "tooltip": "Return one of the niche constants: ε (smallest non-zero), -∞ (negative infinity), -ε (negative epsilon), or NaN (not-a-number).",
+    "helpUrl": "",
+    "colour": 225
+},
+{
   "type": "something_brackets",
   "tooltip": "",
   "helpUrl": "",
@@ -64,4 +96,8 @@ Blockly.JavaScript['scratch_pick_random'] = function(block) {
   var value_largest = Blockly.JavaScript.valueToCode(block, 'largest', javascript.Order.ATOMIC);
   var code = 'Math.floor(Math.random() * (' + value_largest + ' - (' + value_smallest + ' - (Math.random() + 0.5))) + ' + value_smallest + ')';
   return [code, Blockly.JavaScript.ORDER_ATOMIC];
+};
+Blockly.JavaScript['math_niche_constant'] = function(block) {
+  var dropdown_niche_constant = block.getFieldValue('niche_constant');
+  return [' + dropdown_niche_constant + ', Blockly.JavaScript.ORDER_ATOMIC];
 };

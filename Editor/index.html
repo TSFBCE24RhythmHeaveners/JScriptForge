@@ -172,6 +172,7 @@
           </value>
         </block>
         <block type="math_constant"></block>
+		<block type="math_niche_constant"></block>
         <block type="math_number_property">
           <value name="NUMBER_TO_CHECK">
             <shadow type="math_number">
@@ -610,18 +611,12 @@
                           <block type="or"></block>
          </category>
 		 <category name="(Wick) Timeline" colour="0">
-		     <block type="wick_play_project"></block>
-		     <block type="wick_play_sprite"></block>
-		     <block type="wick_stop_project"></block>
-		     <block type="wick_stop_sprite"></block>
-			 <block type="wick_go_play_project"><value name="frame"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
-			 <block type="wick_go_play_sprite"><value name="frame"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
-			 <block type="wick_go_stop_project"><value name="frame"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
-			 <block type="wick_go_stop_sprite"><value name="frame"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
-			 <block type="wick_nextframe_project"></block>
-			 <block type="wick_nextframe_sprite"></block>
-			 <block type="wick_prevframe_project"></block>
-			 <block type="wick_prevframe_sprite"></block>
+		     <block type="wick_play"></block>
+		     <block type="wick_stop"></block>
+			 <block type="wick_go_play"><value name="frame"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
+			 <block type="wick_go_stop"><value name="frame"><shadow type="math_number"><field name="NUM">1</field></shadow></value></block>
+			 <block type="wick_nextframe"></block>
+			 <block type="wick_prevframe"></block>
 		 </category>
 		 <category name="(Wick) Sprite" colour="165">
 		     <block type="wick_xpos_set"><value name="xpos"><shadow type="math_number"><field name="NUM">0</field></shadow></value></block>
@@ -647,6 +642,8 @@
 			 <block type="wick_opacity_show"></block>
 			 <block type="wick_opacity_hide"></block>
 			 <block type="wick_opacity"></block>
+			 <block type="wick_frame_name"></block>
+			 <block type="wick_frame_number"></block>
 		 </category>
          <category name="Sounds" colour="300">
              <block type="set_sound_component"></block>

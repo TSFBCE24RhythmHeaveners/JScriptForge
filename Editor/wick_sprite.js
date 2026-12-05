@@ -1,8 +1,22 @@
 Blockly.defineBlocksWithJsonArray([
 {
   "type": "wick_xpos_set",
-  "message0": "set x-position to %1",
+  "message0": "set %1 x-position to %2",
   "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
+    },
     {
       "type": "input_value",
       "name": "xpos",
@@ -12,14 +26,28 @@ Blockly.defineBlocksWithJsonArray([
   "previousStatement": null,
   "nextStatement": null,
   "colour": 165,
-  "tooltip": "Sets the current sprite's X-position.",
+  "tooltip": "Sets the current sprite's or the parent of said sprite's X-position.",
   "helpUrl": "",
   "inputsInline": false
 },
 {
   "type": "wick_ypos_set",
-  "message0": "set y-position to %1",
+  "message0": "set %1 y-position to %2",
   "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
+    },
     {
       "type": "input_value",
       "name": "ypos",
@@ -29,14 +57,28 @@ Blockly.defineBlocksWithJsonArray([
   "previousStatement": null,
   "nextStatement": null,
   "colour": 165,
-  "tooltip": "Sets the current sprite's Y-position.",
+  "tooltip": "Sets the current sprite's or the parent of said sprite's Y-position.",
   "helpUrl": "",
   "inputsInline": false
 },
 {
   "type": "wick_xpos_change",
-  "message0": "change x-position by %1",
+  "message0": "change %1 x-position by %2",
   "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
+    },
     {
       "type": "input_value",
       "name": "xpos",
@@ -46,14 +88,28 @@ Blockly.defineBlocksWithJsonArray([
   "previousStatement": null,
   "nextStatement": null,
   "colour": 165,
-  "tooltip": "Increases the current sprite's X-position.",
+  "tooltip": "Increases the current sprite's or the parent of said sprite's X-position.",
   "helpUrl": "",
   "inputsInline": false
 },
 {
   "type": "wick_ypos_change",
-  "message0": "change y-position by %1",
+  "message0": "change %1 y-position by %2",
   "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
+    },
     {
       "type": "input_value",
       "name": "ypos",
@@ -63,14 +119,28 @@ Blockly.defineBlocksWithJsonArray([
   "previousStatement": null,
   "nextStatement": null,
   "colour": 165,
-  "tooltip": "Increases the current sprite's Y-position.",
+  "tooltip": "Increases the current sprite's or the parent of said sprite's Y-position.",
   "helpUrl": "",
   "inputsInline": false
 },
 {
   "type": "wick_xpos",
-  "message0": "current x-position %1",
+  "message0": "%1 's current x-position",
   "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
+    },
     {
       "type": "input_dummy",
       "name": ""
@@ -78,22 +148,32 @@ Blockly.defineBlocksWithJsonArray([
   ],
   "output": "Number",
   "colour": 165,
-  "tooltip": "The current sprite's X-position.",
+  "tooltip": "The current sprite's or the parent of said sprite's X-position.",
   "helpUrl": "",
   "inputsInline": false
 },
 {
   "type": "wick_ypos",
-  "message0": "current y-position %1",
+  "message0": "%1 's current y-position",
   "args0": [
     {
-      "type": "input_dummy",
-      "name": ""
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
     }
   ],
   "output": "Number",
   "colour": 165,
-  "tooltip": "The current sprite's Y-position.",
+  "tooltip": "The current sprite's or the parent of said sprite's Y-position.",
   "helpUrl": "",
   "inputsInline": false
 },
@@ -108,7 +188,7 @@ Blockly.defineBlocksWithJsonArray([
   ],
   "output": "Number",
   "colour": 165,
-  "tooltip": "The current sprite's width.",
+  "tooltip": "The current sprite's or the parent of said sprite's width.",
   "helpUrl": "",
   "inputsInline": false
 },
@@ -123,14 +203,28 @@ Blockly.defineBlocksWithJsonArray([
   ],
   "output": "Number",
   "colour": 165,
-  "tooltip": "The current sprite's height.",
+  "tooltip": "The current sprite's or the parent of said sprite's height.",
   "helpUrl": "",
   "inputsInline": false
 },
 {
   "type": "wick_xscale_set",
-  "message0": "set x-stretch to %1",
+  "message0": "set %1 x-stretch to %2",
   "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
+    },
     {
       "type": "input_value",
       "name": "xscale",
@@ -140,14 +234,28 @@ Blockly.defineBlocksWithJsonArray([
   "previousStatement": null,
   "nextStatement": null,
   "colour": 165,
-  "tooltip": "Sets the current sprite's X-stretch.",
+  "tooltip": "Sets the current sprite's or the parent of said sprite's X-stretch.",
   "helpUrl": "",
   "inputsInline": false
 },
 {
   "type": "wick_yscale_set",
-  "message0": "set y-stretch to %1",
+  "message0": "set %1 y-stretch to %2",
   "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
+    },
     {
       "type": "input_value",
       "name": "yscale",
@@ -157,14 +265,28 @@ Blockly.defineBlocksWithJsonArray([
   "previousStatement": null,
   "nextStatement": null,
   "colour": 165,
-  "tooltip": "Sets the current sprite's Y-stretch.",
+  "tooltip": "Sets the current sprite's or the parent of said sprite's Y-stretch.",
   "helpUrl": "",
   "inputsInline": false
 },
 {
   "type": "wick_xscale_change",
-  "message0": "change x-stretch by %1",
+  "message0": "change %1 x-stretch by %2",
   "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
+    },
     {
       "type": "input_value",
       "name": "xscale",
@@ -174,14 +296,28 @@ Blockly.defineBlocksWithJsonArray([
   "previousStatement": null,
   "nextStatement": null,
   "colour": 165,
-  "tooltip": "Increases the current sprite's X-stretch.",
+  "tooltip": "Increases the current sprite's or the parent of said sprite's X-stretch.",
   "helpUrl": "",
   "inputsInline": false
 },
 {
   "type": "wick_yscale_change",
-  "message0": "change y-stretch by %1",
+  "message0": "change %1 y-stretch by %2",
   "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
+    },
     {
       "type": "input_value",
       "name": "yscale",
@@ -191,45 +327,79 @@ Blockly.defineBlocksWithJsonArray([
   "previousStatement": null,
   "nextStatement": null,
   "colour": 165,
-  "tooltip": "Increases the current sprite's Y-stretch.",
+  "tooltip": "Increases the current sprite's or the parent of said sprite's Y-stretch.",
   "helpUrl": "",
   "inputsInline": false
 },
 {
   "type": "wick_xscale",
-  "message0": "current x-stretch %1",
+  "message0": "%1 's current x-stretch",
   "args0": [
     {
-      "type": "input_dummy",
-      "name": ""
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
     }
   ],
   "output": "Number",
   "colour": 165,
-  "tooltip": "The current sprite's X-stretch.",
+  "tooltip": "The current sprite's or the parent of said sprite's X-stretch.",
   "helpUrl": "",
   "inputsInline": false
 },
 {
   "type": "wick_yscale",
-  "message0": "current y-stretch %1",
+  "message0": "%1 's current y-stretch",
   "args0": [
     {
-      "type": "input_dummy",
-      "name": ""
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
     }
   ],
   "output": "Number",
   "colour": 165,
-  "tooltip": "The current sprite's Y-stretch.",
+  "tooltip": "The current sprite's or the parent of said sprite's Y-stretch.",
   "helpUrl": "",
   "inputsInline": false
 },
 {
   "type": "wick_angle_set",
-  "message0": "set angle to %1 °",
+  "message0": "set %1 angle to %2 °",
   "args0": [
     {
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
+    },
+	{
       "type": "input_value",
       "name": "angle",
       "check": "Number"
@@ -238,14 +408,28 @@ Blockly.defineBlocksWithJsonArray([
   "previousStatement": null,
   "nextStatement": null,
   "colour": 165,
-  "tooltip": "Sets the current sprite's angle.",
+  "tooltip": "Sets the current sprite's or the parent of said sprite's angle.",
   "helpUrl": "",
   "inputsInline": true
 },
 {
   "type": "wick_angle_right",
-  "message0": "rotate forward by %1 °",
+  "message0": "rotate %1 forward by %2 °",
   "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
+    },
     {
       "type": "input_value",
       "name": "angle",
@@ -255,14 +439,28 @@ Blockly.defineBlocksWithJsonArray([
   "previousStatement": null,
   "nextStatement": null,
   "colour": 165,
-  "tooltip": "Increases the current sprite's angle clockwise.",
+  "tooltip": "Increases the current sprite's or the parent of said sprite's angle clockwise.",
   "helpUrl": "",
   "inputsInline": true
 },
 {
   "type": "wick_angle_left",
-  "message0": "rotate backward by %1 °",
+  "message0": "rotate %1 backward by %2 °",
   "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
+    },
     {
       "type": "input_value",
       "name": "angle",
@@ -272,29 +470,53 @@ Blockly.defineBlocksWithJsonArray([
   "previousStatement": null,
   "nextStatement": null,
   "colour": 165,
-  "tooltip": "Increases the current sprite's angle counter-clockwise.",
+  "tooltip": "Increases the current sprite's or the parent of said sprite's angle counter-clockwise.",
   "helpUrl": "",
   "inputsInline": true
 },
 {
   "type": "wick_angle",
-  "message0": "current angle %1",
+  "message0": "%1 's current angle",
   "args0": [
     {
-      "type": "input_dummy",
-      "name": ""
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
     }
   ],
   "output": "Number",
   "colour": 165,
-  "tooltip": "The current sprite's X-stretch.",
+  "tooltip": "The current sprite's or the parent of said sprite's angle.",
   "helpUrl": "",
   "inputsInline": true
 },
 {
   "type": "wick_opacity_set",
-  "message0": "set opacity to %1",
+  "message0": "set %1 opacity to %2",
   "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
+    },
     {
       "type": "input_value",
       "name": "opacity",
@@ -304,14 +526,28 @@ Blockly.defineBlocksWithJsonArray([
   "previousStatement": null,
   "nextStatement": null,
   "colour": 165,
-  "tooltip": "Sets the current sprite's opacity.",
+  "tooltip": "Sets the current sprite's or the parent of said sprite's opacity.",
   "helpUrl": "",
   "inputsInline": false
 },
 {
   "type": "wick_opacity_change",
-  "message0": "change opacity by %1",
+  "message0": "change %1 opacity by %2",
   "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
+    },
     {
       "type": "input_value",
       "name": "opacity",
@@ -321,7 +557,7 @@ Blockly.defineBlocksWithJsonArray([
   "previousStatement": null,
   "nextStatement": null,
   "colour": 165,
-  "tooltip": "Increases the current sprite's opacity.",
+  "tooltip": "Increases the current sprite's or the parent of said sprite's opacity.",
   "helpUrl": "",
   "inputsInline": false
 },
@@ -330,14 +566,24 @@ Blockly.defineBlocksWithJsonArray([
   "message0": "show %1",
   "args0": [
     {
-      "type": "input_dummy",
-      "name": ""
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
     }
   ],
   "previousStatement": null,
   "nextStatement": null,
   "colour": 165,
-  "tooltip": "Shows the current sprite without deleting itself.",
+  "tooltip": "Shows the current sprite or the parent of said sprite without deleting itself.",
   "helpUrl": "",
   "inputsInline": false
 },
@@ -346,135 +592,238 @@ Blockly.defineBlocksWithJsonArray([
   "message0": "hide %1",
   "args0": [
     {
-      "type": "input_dummy",
-      "name": ""
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
     }
   ],
   "previousStatement": null,
   "nextStatement": null,
   "colour": 165,
-  "tooltip": "Hides the current sprite without deleting itself.",
+  "tooltip": "Hides the current sprite or the parent of said sprite without deleting itself.",
   "helpUrl": "",
   "inputsInline": false
 },
 {
   "type": "wick_opacity",
-  "message0": "current opacity %1",
+  "message0": "%1 's current opacity",
   "args0": [
     {
-      "type": "input_dummy",
-      "name": ""
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
     }
   ],
   "output": "Number",
   "colour": 165,
-  "tooltip": "The current sprite's opacity.",
+  "tooltip": "The current sprite's or the parent of said sprite's opacity.",
+  "helpUrl": "",
+  "inputsInline": true
+},
+{
+  "type": "wick_frame_name",
+  "message0": "%1 's current frame name",
+  "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
+    }
+  ],
+  "output": null,
+  "colour": 165,
+  "tooltip": "The current sprite or the parent of said sprite frame's name.",
+  "helpUrl": "",
+  "inputsInline": true
+},
+{
+  "type": "wick_frame_number",
+  "message0": "%1 's current frame number",
+  "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
+    }
+  ],
+  "output": "Number",
+  "colour": 165,
+  "tooltip": "The current sprite or the parent of said sprite frame's number.",
   "helpUrl": "",
   "inputsInline": true
 }
 ]);
 Blockly.JavaScript['wick_xpos_set'] = function(block) {
+  var dropdown_target = block.getFieldValue('target');
   var sprite_xpos_set = Blockly.JavaScript.valueToCode(block, 'xpos', javascript.Order.ATOMIC);
-  var code = 'this.x = (' + sprite_xpos_set + ');\n';
+  var code = ' + dropdown_target + ' + 'x = (' + sprite_xpos_set + ');\n';
   return code;
 };
 Blockly.JavaScript['wick_ypos_set'] = function(block) {
+  var dropdown_target = block.getFieldValue('target');
   var sprite_ypos_set = Blockly.JavaScript.valueToCode(block, 'ypos', javascript.Order.ATOMIC);
-  var code = 'this.y = (' + sprite_ypos_set + ');\n';
+  var code = ' + dropdown_target + ' + 'y = (' + sprite_ypos_set + ');\n';
   return code;
 };
 Blockly.JavaScript['wick_xpos_change'] = function(block) {
+  var dropdown_target = block.getFieldValue('target');
   var sprite_xpos_change = Blockly.JavaScript.valueToCode(block, 'xpos', javascript.Order.ATOMIC);
-  var code = 'this.x += (' + sprite_xpos_change + ');\n';
+  var code = ' + dropdown_target + ' + 'x += (' + sprite_xpos_change + ');\n';
   return code;
 };
 Blockly.JavaScript['wick_ypos_change'] = function(block) {
+  var dropdown_target = block.getFieldValue('target');
   var sprite_ypos_change = Blockly.JavaScript.valueToCode(block, 'ypos', javascript.Order.ATOMIC);
-  var code = 'this.y += (' + sprite_ypos_change + ');\n';
+  var code = ' + dropdown_target + ' + 'y += (' + sprite_ypos_change + ');\n';
   return code;
 };
 Blockly.JavaScript['wick_xpos'] = function(block) {
-  var code = 'this.x';
+  var dropdown_target = block.getFieldValue('target');
+  var code = ' + dropdown_target + ' + 'x';
   return [code, Blockly.JavaScript.ORDER_NONE];
 };
 Blockly.JavaScript['wick_ypos'] = function(block) {
-  var code = 'this.y';
+  var dropdown_target = block.getFieldValue('target');
+  var code = ' + dropdown_target + ' + 'y';
   return [code, Blockly.JavaScript.ORDER_NONE];
 };
 Blockly.JavaScript['wick_sprite_width'] = function(block) {
-  var code = 'this.width';
+  var dropdown_target = block.getFieldValue('target');
+  var code = ' + dropdown_target + ' + 'width';
   return [code, Blockly.JavaScript.ORDER_NONE];
 };
 Blockly.JavaScript['wick_sprite_height'] = function(block) {
-  var code = 'this.height';
+  var dropdown_target = block.getFieldValue('target');
+  var code = ' + dropdown_target + ' + 'height';
   return [code, Blockly.JavaScript.ORDER_NONE];
 };
 Blockly.JavaScript['wick_xscale_set'] = function(block) {
+  var dropdown_target = block.getFieldValue('target');
   var sprite_xscale_set = Blockly.JavaScript.valueToCode(block, 'xscale', javascript.Order.ATOMIC);
-  var code = 'this.scaleX = (' + sprite_xscale_set + ');\n';
+  var code = ' + dropdown_target + ' + 'scaleX = (' + sprite_xscale_set + ');\n';
   return code;
 };
 Blockly.JavaScript['wick_yscale_set'] = function(block) {
+  var dropdown_target = block.getFieldValue('target');
   var sprite_yscale_set = Blockly.JavaScript.valueToCode(block, 'yscale', javascript.Order.ATOMIC);
-  var code = 'this.scaleY = (' + sprite_yscale_set + ');\n';
+  var code = ' + dropdown_target + ' + 'scaleY = (' + sprite_yscale_set + ');\n';
   return code;
 };
 Blockly.JavaScript['wick_xscale_change'] = function(block) {
+  var dropdown_target = block.getFieldValue('target');
   var sprite_xscale_change = Blockly.JavaScript.valueToCode(block, 'xscale', javascript.Order.ATOMIC);
-  var code = 'this.scaleX += (' + sprite_xscale_change + ');\n';
+  var code = ' + dropdown_target + ' + 'scaleX += (' + sprite_xscale_change + ');\n';
   return code;
 };
 Blockly.JavaScript['wick_yscale_change'] = function(block) {
+  var dropdown_target = block.getFieldValue('target');
   var sprite_yscale_change = Blockly.JavaScript.valueToCode(block, 'yscale', javascript.Order.ATOMIC);
-  var code = 'this.scaleY += (' + sprite_yscale_change + ');\n';
+  var code = ' + dropdown_target + ' + 'scaleY += (' + sprite_yscale_change + ');\n';
   return code;
 };
 Blockly.JavaScript['wick_xscale'] = function(block) {
-  var code = 'this.scaleX';
+  var dropdown_target = block.getFieldValue('target');
+  var code = ' + dropdown_target + ' + 'scaleX';
   return [code, Blockly.JavaScript.ORDER_NONE];
 };
 Blockly.JavaScript['wick_yscale'] = function(block) {
-  var code = 'this.scaleY';
+  var dropdown_target = block.getFieldValue('target');
+  var code = ' + dropdown_target + ' + 'scaleY';
   return [code, Blockly.JavaScript.ORDER_NONE];
 };
 Blockly.JavaScript['wick_angle_set'] = function(block) {
+  var dropdown_target = block.getFieldValue('target');
   var sprite_angle_set = Blockly.JavaScript.valueToCode(block, 'angle', javascript.Order.ATOMIC);
-  var code = 'this.rotation = (' + sprite_angle_set + ');\n';
+  var code = ' + dropdown_target + ' + 'rotation = (' + sprite_angle_set + ');\n';
   return code;
 };
 Blockly.JavaScript['wick_angle_right'] = function(block) {
+  var dropdown_target = block.getFieldValue('target');
   var sprite_angle_right = Blockly.JavaScript.valueToCode(block, 'angle', javascript.Order.ATOMIC);
-  var code = 'this.rotation += (' + sprite_angle_right + ');\n';
+  var code = ' + dropdown_target + ' + 'rotation += (' + sprite_angle_right + ');\n';
   return code;
 };
 Blockly.JavaScript['wick_angle_left'] = function(block) {
+  var dropdown_target = block.getFieldValue('target');
   var sprite_angle_left = Blockly.JavaScript.valueToCode(block, 'angle', javascript.Order.ATOMIC);
-  var code = 'this.rotation -= (' + sprite_angle_left + ');\n';
+  var code = ' + dropdown_target + ' + 'rotation -= (' + sprite_angle_left + ');\n';
   return code;
 };
 Blockly.JavaScript['wick_angle'] = function(block) {
-  var code = 'this.rotation';
+  var dropdown_target = block.getFieldValue('target');
+  var code = ' + dropdown_target + ' + 'rotation';
   return [code, Blockly.JavaScript.ORDER_NONE];
 };
 Blockly.JavaScript['wick_opacity_set'] = function(block) {
+  var dropdown_target = block.getFieldValue('target');
   var sprite_opacity_set = Blockly.JavaScript.valueToCode(block, 'opacity', javascript.Order.ATOMIC);
-  var code = 'this.opacity = (' + sprite_opacity_set + ');\n';
+  var code = ' + dropdown_target + ' + 'opacity = (' + sprite_opacity_set + ');\n';
   return code;
 };
 Blockly.JavaScript['wick_opacity_change'] = function(block) {
+  var dropdown_target = block.getFieldValue('target');
   var sprite_opacity_change = Blockly.JavaScript.valueToCode(block, 'opacity', javascript.Order.ATOMIC);
-  var code = 'this.opacity += (' + sprite_opacity_change + ' / 100);\n';
+  var code = ' + dropdown_target + ' + 'opacity += (' + sprite_opacity_change + ' / 100);\n';
   return code;
 };
 Blockly.JavaScript['wick_opacity_show'] = function(block) {
-  var code = 'this.opacity = 1;\n';
+  var dropdown_target = block.getFieldValue('target');
+  var code = ' + dropdown_target + ' + 'opacity = 1;\n';
   return code;
 };
 Blockly.JavaScript['wick_opacity_hide'] = function(block) {
-  var code = 'this.opacity = 0;\n';
+  var dropdown_target = block.getFieldValue('target');
+  var code = ' + dropdown_target + ' + 'opacity = 0;\n';
   return code;
 };
 Blockly.JavaScript['wick_opacity'] = function(block) {
-  var code = 'this.opacity';
+  var dropdown_target = block.getFieldValue('target');
+  var code = ' + dropdown_target + ' + 'opacity';
+  return [code, Blockly.JavaScript.ORDER_NONE];
+};
+Blockly.JavaScript['wick_frame_name'] = function(block) {
+  var dropdown_target = block.getFieldValue('target');
+  var code = ' + dropdown_target + ' + 'currentFrameName';
+  return [code, Blockly.JavaScript.ORDER_NONE];
+};
+Blockly.JavaScript['wick_frame_number'] = function(block) {
+  var dropdown_target = block.getFieldValue('target');
+  var code = ' + dropdown_target + ' + 'currentFrameNumber';
   return [code, Blockly.JavaScript.ORDER_NONE];
 };

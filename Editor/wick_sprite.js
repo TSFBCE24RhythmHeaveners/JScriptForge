@@ -140,10 +140,6 @@ Blockly.defineBlocksWithJsonArray([
           "parent."
         ]
       ]
-    },
-    {
-      "type": "input_dummy",
-      "name": ""
     }
   ],
   "output": "Number",

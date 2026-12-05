@@ -131,7 +131,7 @@ Blockly.defineBlocksWithJsonArray([
 },
 {
   "type": "wick_nextframe",
-  "message0": "go to next project frame %1",
+  "message0": "go to next %1 frame",
   "args0": [
     {
       "type": "field_dropdown",
@@ -161,7 +161,7 @@ Blockly.defineBlocksWithJsonArray([
 },
 {
   "type": "wick_prevframe",
-  "message0": "go to previous project frame %1",
+  "message0": "go to previous %1 frame",
   "args0": [
     {
       "type": "field_dropdown",

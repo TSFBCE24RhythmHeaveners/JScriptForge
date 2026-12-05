@@ -31,7 +31,7 @@ Blockly.defineBlocksWithJsonArray([
 },
 {
   "type": "wick_stop",
-  "message0": "stop project timeline %1",
+  "message0": "stop %1 timeline",
   "args0": [
     {
       "type": "field_dropdown",

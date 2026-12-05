@@ -179,11 +179,21 @@ Blockly.defineBlocksWithJsonArray([
 },
 {
   "type": "wick_sprite_width",
-  "message0": "current width %1",
+  "message0": "%1 's current width",
   "args0": [
     {
-      "type": "input_dummy",
-      "name": ""
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
     }
   ],
   "output": "Number",
@@ -194,11 +204,21 @@ Blockly.defineBlocksWithJsonArray([
 },
 {
   "type": "wick_sprite_height",
-  "message0": "current height %1",
+  "message0": "%1 's current height",
   "args0": [
     {
-      "type": "input_dummy",
-      "name": ""
+      "type": "field_dropdown",
+      "name": "target",
+      "options": [
+        [
+          "sprite",
+          "this."
+        ],
+        [
+          "parent",
+          "parent."
+        ]
+      ]
     }
   ],
   "output": "Number",

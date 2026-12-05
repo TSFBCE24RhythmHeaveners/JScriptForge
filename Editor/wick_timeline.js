@@ -192,33 +192,33 @@ Blockly.defineBlocksWithJsonArray([
 ]);
 Blockly.JavaScript['wick_play'] = function(block) {
   var dropdown_target = block.getFieldValue('target');
-  var code = ' + dropdown_target + ' + 'play();\n';
+  var code = '' + dropdown_target + '' + 'play();\n';
   return code;
 };
 Blockly.JavaScript['wick_stop'] = function(block) {
   var dropdown_target = block.getFieldValue('target');
-  var code = ' + dropdown_target + ' + 'stop();\n';
+  var code = '' + dropdown_target + '' + 'stop();\n';
   return code;
 };
 Blockly.JavaScript['wick_go_play'] = function(block) {
   var dropdown_target = block.getFieldValue('target');
   var go_play_frame = Blockly.JavaScript.valueToCode(block, 'frame', javascript.Order.ATOMIC);
-  var code = ' + dropdown_target + ' + 'gotoAndPlay(' + go_play_frame + ');\n';
+  var code = '' + dropdown_target + '' + 'gotoAndPlay(' + go_play_frame + ');\n';
   return code;
 };
 Blockly.JavaScript['wick_go_stop'] = function(block) {
   var dropdown_target = block.getFieldValue('target');
   var go_stop_frame = Blockly.JavaScript.valueToCode(block, 'frame', javascript.Order.ATOMIC);
-  var code = ' + dropdown_target + ' + 'gotoAndStop(' + go_stop_frame + ');\n';
+  var code = '' + dropdown_target + '' + 'gotoAndStop(' + go_stop_frame + ');\n';
   return code;
 };
 Blockly.JavaScript['wick_nextframe'] = function(block) {
   var dropdown_target = block.getFieldValue('target');
-  var code = ' + dropdown_target + ' + 'gotoPrevFrame();\n';
+  var code = '' + dropdown_target + '' + 'gotoPrevFrame();\n';
   return code;
 };
 Blockly.JavaScript['wick_prevframe'] = function(block) {
   var dropdown_target = block.getFieldValue('target');
-  var code = ' + dropdown_target + ' + 'gotoPrevFrame();\n';
+  var code = '' + dropdown_target + '' + 'gotoPrevFrame();\n';
   return code;
 };

@@ -99,5 +99,6 @@ Blockly.JavaScript['scratch_pick_random'] = function(block) {
 };
 Blockly.JavaScript['math_niche_constant'] = function(block) {
   var dropdown_niche_constant = block.getFieldValue('niche_constant');
-  return [' + dropdown_niche_constant + ', Blockly.JavaScript.ORDER_ATOMIC];
+  var code = '' + dropdown_niche_constant + '';
+  return [code, Blockly.JavaScript.ORDER_ATOMIC];
 };

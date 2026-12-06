@@ -757,7 +757,7 @@ Blockly.defineBlocksWithJsonArray([
 },
 {
   "type": "wick_text_change",
-  "message0": "change text object (edit this in Wick Editor)'s text to %1",
+  "message0": "change (edit in Wick Editor)'s text to %1",
   "args0": [
     {
       "type": "input_value",
@@ -774,7 +774,7 @@ Blockly.defineBlocksWithJsonArray([
 },
 {
   "type": "wick_hits",
-  "message0": "%1 is touching (edit this in Wick Editor)",
+  "message0": "%1 is touching (edit in Wick Editor)",
   "args0": [
     {
       "type": "field_dropdown",

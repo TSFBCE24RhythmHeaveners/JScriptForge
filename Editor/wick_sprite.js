@@ -757,16 +757,11 @@ Blockly.defineBlocksWithJsonArray([
 },
 {
   "type": "wick_text_change",
-  "message0": "change text object %1 's text to %2 ",
+  "message0": "change text object (edit this in Wick Editor)'s text to %1",
   "args0": [
     {
       "type": "input_value",
-      "name": "text_object_name",
-      "check": null
-    },
-    {
-      "type": "input_value",
-      "name": "text_target_change",
+      "name": "text_change",
       "check": null
     }
   ],
@@ -779,7 +774,7 @@ Blockly.defineBlocksWithJsonArray([
 },
 {
   "type": "wick_hits",
-  "message0": "%1 is touching %2",
+  "message0": "%1 is touching (edit this in Wick Editor)",
   "args0": [
     {
       "type": "field_dropdown",
@@ -794,11 +789,6 @@ Blockly.defineBlocksWithJsonArray([
           "parent."
         ]
       ]
-    },
-    {
-      "type": "input_value",
-      "name": "hitting",
-      "check": null
     }
   ],
   "output": "Boolean",
@@ -957,14 +947,13 @@ Blockly.JavaScript['wick_count_clones'] = function(block) {
   return [code, Blockly.JavaScript.ORDER_NONE];
 };
 Blockly.JavaScript['wick_text_change'] = function(block) {
-  var value_text_object_name = Blockly.JavaScript.valueToCode(block, 'text_object_name', javascript.Order.ATOMIC);
-  var value_text_target_change = Blockly.JavaScript.valueToCode(block, 'text_target_change', javascript.Order.ATOMIC);
-  var code = '' + value_text_object_name + '' + '.setText(' + value_text_target_change + ')';
+  var value_text_change = Blockly.JavaScript.valueToCode(block, 'text_change', javascript.Order.ATOMIC);
+  var code = 'EditThisInWickEditor.setText(' + value_text_target_change + ')';
   return [code, Blockly.JavaScript.ORDER_NONE];
 };
 Blockly.JavaScript['wick_hits'] = function(block) {
   var dropdown_target = block.getFieldValue('target');
   var value_hitting = Blockly.JavaScript.valueToCode(block, 'hitting', javascript.Order.ATOMIC);
-  var code = '' + dropdown_target + '' + 'hits(' + value_hitting + ')';
+  var code = '' + dropdown_target + '' + 'hits(EditThisInWickEditor)';
   return [code, Blockly.JavaScript.ORDER_NONE];
 };

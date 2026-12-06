@@ -85,7 +85,7 @@ Blockly.defineBlocksWithJsonArray([
 {
   "type": "something_enter_anything",
   "tooltip": "Enter anything here.",
-  "helpUrl": "";
+  "helpUrl": "",
   "message0": "· %1 ·",
   "args0": [
     {

@@ -92,7 +92,7 @@ Blockly.defineBlocksWithJsonArray([
       "type": "input_value",
       "name": "anything",
       "check": null
-    },
+    }
   ]
   "output": null,
   "colour": 120,
@@ -108,7 +108,7 @@ Blockly.defineBlocksWithJsonArray([
       "type": "field_input",
       "name": "text",
       "text": "abc"
-    },
+    }
   ],
   "output": null,
   "colour": 180,

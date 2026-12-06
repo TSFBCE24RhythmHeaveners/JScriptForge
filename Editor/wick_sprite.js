@@ -949,7 +949,7 @@ Blockly.JavaScript['wick_count_clones'] = function(block) {
 Blockly.JavaScript['wick_text_change'] = function(block) {
   var value_text_change = Blockly.JavaScript.valueToCode(block, 'text_change', javascript.Order.ATOMIC);
   var code = 'EditThisInWickEditor.setText(' + value_text_target_change + ')';
-  return [code, Blockly.JavaScript.ORDER_NONE];
+  return code;
 };
 Blockly.JavaScript['wick_hits'] = function(block) {
   var dropdown_target = block.getFieldValue('target');

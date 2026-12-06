@@ -95,7 +95,7 @@ Blockly.defineBlocksWithJsonArray([
     }
   ]
   "output": null,
-  "colour": 120,
+  "colour": 180,
   "inputsInline": true
 },
 {

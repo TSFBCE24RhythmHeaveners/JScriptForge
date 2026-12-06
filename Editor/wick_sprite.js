@@ -706,7 +706,7 @@ Blockly.defineBlocksWithJsonArray([
 },
 {
   "type": "wick_make_clone",
-  "message0": "create clone of %1,
+  "message0": "create clone of %1",
   "args0": [
     {
       "type": "field_dropdown",

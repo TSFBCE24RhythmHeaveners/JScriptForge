@@ -957,9 +957,9 @@ Blockly.JavaScript['wick_count_clones'] = function(block) {
   return [code, Blockly.JavaScript.ORDER_NONE];
 };
 Blockly.JavaScript['wick_text_change'] = function(block) {
-  var text_object_name = Blockly.JavaScript.valueToCode(block, 'text_object_name', javascript.Order.ATOMIC);
-  var text_target_change = Blockly.JavaScript.valueToCode(block, 'text_target_change', javascript.Order.ATOMIC);
-  var code = '' + text_object_name + '' + 'setText(' + text_target_change + ')';
+  var value_text_object_name = Blockly.JavaScript.valueToCode(block, 'text_object_name', javascript.Order.ATOMIC);
+  var value_text_target_change = Blockly.JavaScript.valueToCode(block, 'text_target_change', javascript.Order.ATOMIC);
+  var code = '' + value_text_object_name + '' + '.setText(' + value_text_target_change + ')';
   return [code, Blockly.JavaScript.ORDER_NONE];
 };
 Blockly.JavaScript['wick_hits'] = function(block) {

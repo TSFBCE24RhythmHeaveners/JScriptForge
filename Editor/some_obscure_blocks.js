@@ -81,6 +81,38 @@ Blockly.defineBlocksWithJsonArray([
   "output": null,
   "colour": 120,
   "inputsInline": true
+},
+{
+  "type": "something_enter_anything",
+  "tooltip": "Enter anything here.",
+  "helpUrl": "";
+  "message0": "· %1 ·",
+  "args0": [
+    {
+      "type": "input_value",
+      "name": "anything",
+      "check": null
+    },
+  ]
+  "output": null,
+  "colour": 120,
+  "inputsInline": true
+},
+{
+  "type": "something_placeholder_text",
+  "tooltip": "",
+  "helpUrl": "",
+  "message0": " %1 ",
+  "args0": [
+    {
+      "type": "field_input",
+      "name": "text",
+      "text": "abc"
+    },
+  ],
+  "output": null,
+  "colour": 180,
+  "inputsInline": true
 }
 ]);
 Blockly.JavaScript['logic_valid'] = function(block) {
@@ -100,5 +132,15 @@ Blockly.JavaScript['scratch_pick_random'] = function(block) {
 Blockly.JavaScript['math_niche_constant'] = function(block) {
   var dropdown_niche_constant = block.getFieldValue('niche_constant');
   var code = '' + dropdown_niche_constant + '';
+  return [code, Blockly.JavaScript.ORDER_ATOMIC];
+};
+Blockly.JavaScript['something_enter_anything'] = function(block) {
+  var value_anything = Blockly.JavaScript.valueToCode(block, 'anything', javascript.Order.ATOMIC);
+  var code = '' + value_anything + '';
+  return [code, Blockly.JavaScript.ORDER_ATOMIC];
+};
+Blockly.JavaScript['something_placeholder_text'] = function(block) {
+  var field_text = Blockly.JavaScript.valueToCode(block, 'text', javascript.Order.ATOMIC);
+  var code = '' + field_text + '';
   return [code, Blockly.JavaScript.ORDER_ATOMIC];
 };

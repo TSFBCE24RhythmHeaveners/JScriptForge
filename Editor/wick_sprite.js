@@ -964,7 +964,7 @@ Blockly.JavaScript['wick_text_change'] = function(block) {
 };
 Blockly.JavaScript['wick_hits'] = function(block) {
   var dropdown_target = block.getFieldValue('target');
-  var value_hitting = Blockly.JavaScript.valueToCode(block, 'xscale', javascript.Order.ATOMIC);
+  var value_hitting = Blockly.JavaScript.valueToCode(block, 'hitting', javascript.Order.ATOMIC);
   var code = '' + dropdown_target + '' + 'hits(' + value_hitting + ')';
   return [code, Blockly.JavaScript.ORDER_NONE];
 };

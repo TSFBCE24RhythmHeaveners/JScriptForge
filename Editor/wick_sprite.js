@@ -725,7 +725,7 @@ Blockly.defineBlocksWithJsonArray([
   ],
   "previousStatement": null,
   "nextStatement": null,
-  "colour": 0,
+  "colour": 165,
   "tooltip": "Creates a clone of the current sprite or the parent of said sprite.",
   "helpUrl": "",
   "inputsInline": false
@@ -801,8 +801,8 @@ Blockly.defineBlocksWithJsonArray([
       "check": null
     }
   ],
-  "previousStatement": null,
-  "colour": 0,
+  "output": "Boolean",
+  "colour": 165,
   "tooltip": "Determine if two objects hit each other,",
   "helpUrl": "",
   "inputsInline": false

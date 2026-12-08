@@ -761,7 +761,7 @@ Blockly.defineBlocksWithJsonArray([
   "args0": [
     {
       "type": "field_input",
-      "name": "hitting",
+      "name": "text_name",
       "text": "textname"
     },
 	{

@@ -757,9 +757,14 @@ Blockly.defineBlocksWithJsonArray([
 },
 {
   "type": "wick_text_change",
-  "message0": "change (edit in Wick Editor)'s text to %1",
+  "message0": "change %1 's text to %2",
   "args0": [
     {
+      "type": "field_input",
+      "name": "hitting",
+      "text": "textname"
+    },
+	{
       "type": "input_value",
       "name": "text_change",
       "check": null
@@ -774,7 +779,7 @@ Blockly.defineBlocksWithJsonArray([
 },
 {
   "type": "wick_hits",
-  "message0": "%1 is touching (edit in Wick Editor)",
+  "message0": "%1 is touching %2",
   "args0": [
     {
       "type": "field_dropdown",
@@ -789,6 +794,11 @@ Blockly.defineBlocksWithJsonArray([
           "parent."
         ]
       ]
+    },
+	{
+      "type": "field_input",
+      "name": "hitting",
+      "text": "that"
     }
   ],
   "output": "Boolean",
@@ -947,13 +957,14 @@ Blockly.JavaScript['wick_count_clones'] = function(block) {
   return [code, Blockly.JavaScript.ORDER_NONE];
 };
 Blockly.JavaScript['wick_text_change'] = function(block) {
+  var field_text_name = block.getFieldValue('text_name');
   var value_text_change = Blockly.JavaScript.valueToCode(block, 'text_change', javascript.Order.ATOMIC);
-  var code = 'EditThisInWickEditor.setText(' + value_text_change + ')';
+  var code = '' + field_text_name + '' + '.setText(' + value_text_change + ')';
   return code;
 };
 Blockly.JavaScript['wick_hits'] = function(block) {
   var dropdown_target = block.getFieldValue('target');
-  var value_hitting = Blockly.JavaScript.valueToCode(block, 'hitting', javascript.Order.ATOMIC);
-  var code = '' + dropdown_target + '' + 'hits(EditThisInWickEditor)';
+  var field_hitting = block.getFieldValue('hitting');
+  var code = '' + dropdown_target + '' + 'hits(' + field_hitting + ')';
   return [code, Blockly.JavaScript.ORDER_NONE];
 };

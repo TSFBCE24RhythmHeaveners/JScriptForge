@@ -94,7 +94,7 @@ Blockly.JavaScript['something_brackets'] = function(block) {
 Blockly.JavaScript['scratch_pick_random'] = function(block) {
   var value_smallest = Blockly.JavaScript.valueToCode(block, 'smallest', javascript.Order.ATOMIC);
   var value_largest = Blockly.JavaScript.valueToCode(block, 'largest', javascript.Order.ATOMIC);
-  var code = 'Math.floor(Math.random() * (' + value_largest + ' - (' + value_smallest + ' - (Math.random() + 0.5))) + ' + value_smallest + ')';
+  var code = 'Math.min(Math.max(Math.floor(Math.random() * (' + value_largest + ' - (' + value_smallest + ' - (Math.random() + 0.5))) + ' + value_smallest + '), 1), ' + value_largest + ')';
   return [code, Blockly.JavaScript.ORDER_ATOMIC];
 };
 Blockly.JavaScript['math_niche_constant'] = function(block) {

@@ -126,6 +126,6 @@ Blockly.JavaScript['math_niche_constant'] = function(block) {
 Blockly.JavaScript['math_logarithm_base'] = function(block) {
   var value_base = Blockly.JavaScript.valueToCode(block, 'base', javascript.Order.ATOMIC);
   var value_antilog = Blockly.JavaScript.valueToCode(block, 'antilog', javascript.Order.ATOMIC);
-  var code = '' + value_base + ' == (2) ? Math.log2(' + value_antilog + ') : (' + value_base + ' == Math.E ? Math.log(' + value_antilog + ') : (' + value_base + ' == (10) ? Math.log10(' + value_antilog + ') : Math.log(' + value_antilog + ') / Math.log(' + value_base + ')));';
+  var code = '' + value_base + ' == (2) ? Math.log2(' + value_antilog + ') : (' + value_base + ' == Math.E ? Math.log(' + value_antilog + ') : (' + value_base + ' == (10) ? Math.log10(' + value_antilog + ') : Math.log(' + value_antilog + ') / Math.log(' + value_base + ')))';
   return [code, Blockly.JavaScript.ORDER_ATOMIC];
 };

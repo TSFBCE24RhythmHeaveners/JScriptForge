@@ -16,12 +16,28 @@ Blockly.defineBlocksWithJsonArray([
       "name": "niche_constant",
       "options": [
         [
-          "ε",
+          "2^-52",
           "Number.EPSILON"
         ],
 		[
+          "-(2^-52)",
+          "-Number.EPSILON"
+        ],
+		[
+          "ε",
+          "Number.MIN_VALUE"
+        ],
+		[
           "-ε",
-          "(0 - Number.EPSILON)"
+          "-Number.MIN_VALUE"
+        ],
+		[
+          "TREE(3)",
+          "Number.MAX_VALUE"
+        ],
+		[
+          "-TREE(3)",
+          "-Number.MAX_VALUE"
         ],
         [
           "-∞",
@@ -35,7 +51,7 @@ Blockly.defineBlocksWithJsonArray([
     }
     ],
     "output": null,
-    "tooltip": "Return one of the niche constants: ε (smallest non-zero), -∞ (negative infinity), -ε (negative epsilon), or NaN (not-a-number).",
+    "tooltip": "Return one of the niche constants: \n 2^-52 (IEEE 754 gap between 1 & 2), its negative (-(2^-52)), \n ε (smallest non-zero), \n -ε (negative epsilon), TREE(3) (largest finite number), its negative (-TREE(3)), \n -∞ (negative infinity), \n or NaN (not-a-number).",
     "helpUrl": "",
     "colour": 225
 },
@@ -102,7 +118,44 @@ Blockly.defineBlocksWithJsonArray([
   "output": null,
   "colour": 225,
   "inputsInline": true
-}
+},
+{
+    "type": "math_log_and_exp",
+    "message0": "%1 of %2",
+	"args0": [
+    {
+      "type": "field_dropdown",
+      "name": "log_type",
+      "options": [
+        [
+          "binary logarithm",
+          "Math.log2"
+        ],
+		[
+          "decimal logarithm",
+          "Math.log10"
+        ],
+		[
+          "natural+1 logarithm",
+          "Math.log1p"
+        ],
+		[
+          "natural-1 exponent",
+          "Math.expm1"
+        ]
+      ]
+    },
+	{
+      "type": "input_value",
+      "name": "inputnum",
+      "check": "Number"
+    }
+    ],
+    "output": null,
+    "tooltip": "Log2 (binary logarithm), \n Log10 (decimal logarithm), \n Log+1 (natural-1 logarithm), \n or Exp-1 (natural-1 exponent) of a specific number.",
+    "helpUrl": "",
+    "colour": 225
+},
 ]);
 Blockly.JavaScript['logic_valid'] = function(block) {
   return ['true', Blockly.JavaScript.ORDER_ATOMIC];
@@ -126,6 +179,12 @@ Blockly.JavaScript['math_niche_constant'] = function(block) {
 Blockly.JavaScript['math_logarithm_base'] = function(block) {
   var value_base = Blockly.JavaScript.valueToCode(block, 'base', javascript.Order.ATOMIC);
   var value_antilog = Blockly.JavaScript.valueToCode(block, 'antilog', javascript.Order.ATOMIC);
-  var code = '' + value_base + ' == (2) ? Math.log2(' + value_antilog + ') : (' + value_base + ' == Math.E ? Math.log(' + value_antilog + ') : (' + value_base + ' == (10) ? Math.log10(' + value_antilog + ') : Math.log(' + value_antilog + ') / Math.log(' + value_base + ')))';
+  var code = 'Math.log(' + value_antilog + ') / Math.log(' + value_base + ')';
+  return [code, Blockly.JavaScript.ORDER_ATOMIC];
+};
+Blockly.JavaScript['math_log_and_exp'] = function(block) {
+  var dropdown_logtype = block.getFieldValue('log_type');
+  var value_inputnum = Blockly.JavaScript.valueToCode(block, 'inputnum', javascript.Order.ATOMIC);
+  var code = '' + dropdown_logtype + '' + '(' + value_inputnum + ')';
   return [code, Blockly.JavaScript.ORDER_ATOMIC];
 };

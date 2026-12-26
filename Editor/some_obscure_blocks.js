@@ -15,14 +15,6 @@ Blockly.defineBlocksWithJsonArray([
       "type": "field_dropdown",
       "name": "niche_constant",
       "options": [
-        [
-          "2^-52",
-          "Number.EPSILON"
-        ],
-		[
-          "-(2^-52)",
-          "-Number.EPSILON"
-        ],
 		[
           "ε",
           "Number.MIN_VALUE"
@@ -38,6 +30,14 @@ Blockly.defineBlocksWithJsonArray([
 		[
           "-TREE(3)",
           "-Number.MAX_VALUE"
+        ],
+		[
+          "2^-52",
+          "Number.EPSILON"
+        ],
+		[
+          "-(2^-52)",
+          "-Number.EPSILON"
         ],
         [
           "-∞",

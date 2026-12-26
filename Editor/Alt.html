@@ -628,6 +628,14 @@
                           <block type="scratch_join"></block>
                           <block type="or"></block>
          </category>
+         <category name="Sounds" colour="300">
+             <block type="set_sound_component"></block>
+             <block type="play_pause_sound_component"></block>
+             <block type="is_doing_this_sound_component"></block>
+             <block type="set_setting_sound_component"></block>
+			 <block type="playnotegmidi"></block>
+	         <block type="calculate_note_as_play_rate"></block>
+		 </category>
 		 <category name="(Wick) Timeline" colour="0">
 		     <block type="wick_play"></block>
 		     <block type="wick_stop"></block>
@@ -667,13 +675,11 @@
 			 <block type="wick_text_change"><value name="text_change"><shadow type="text"><field name="TEXT">abc</field></shadow></value></block>
 			 <block type="wick_hits"><value name="hitting"><shadow type="text"><field name="TEXT">sprite</field></shadow></value></block>
 		 </category>
-         <category name="Sounds" colour="300">
-             <block type="set_sound_component"></block>
-             <block type="play_pause_sound_component"></block>
-             <block type="is_doing_this_sound_component"></block>
-             <block type="set_setting_sound_component"></block>
-			 <block type="playnotegmidi"></block>
-	         <block type="calculate_note_as_play_rate"></block>
+		 <category name="(Wick) Input" colour="54">
+		     <block type="wick_mouse_position"></block>
+		     <block type="wick_mouse_move"></block>
+			 <block type="wick_last_key_pressed"></block>
+			 <block type="wick_indicate_key_pressed"></block>
 		 </category>
          <category name="Addons" toolboxitemid="categoryAddon" colour="50" id="addons">
              <button text="Add an addon..." callbackkey="addAddon"></button>
@@ -846,8 +852,7 @@ Blockly.Xml.domToWorkspace(xml, workspace);
    <script src="gsmWindowFunction.js"></script>
    <script src="gvbvdxx_blocks.js"></script>
    <script src="URLsettings.js"></script>
-   <script src="wick_timeline.js"></script>
-   <script src="wick_sprite.js"></script>
+   <script src="wick_timeline.js"></script><script src="wick_sprite.js"></script><script src="wick_input.js"></script>
    <script src="strict_equality.js"></script>
    <script src="openlinkblankself.js"></script>
    <script src="some_obscure_blocks.js"></script>

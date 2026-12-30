@@ -25,7 +25,7 @@ Blockly.defineBlocksWithJsonArray([
 Blockly.JavaScript['wait_until'] = function(block) {
   var waituntil_operator = Blockly.JavaScript.valueToCode(block, 'waitoperator', javascript.Order.ATOMIC);
   var waituntil_statement = Blockly.JavaScript.valueToCode(block, 'waitstatement', javascript.Order.ATOMIC);
-  var code = 'const timer = setInterval(() => {\n  if (' + waituntil_operator + ' == true) {\n    clearInterval(timer);\n    ' + waituntil_statement + ';\n  }\n}, 400);\n';
+  var code = 'setInterval(function(){if (' + waituntil_operator + ') { ' + waituntil_statement + ' window.clearInterval(); } }, 1800);\n';
   return code;
 };
 
